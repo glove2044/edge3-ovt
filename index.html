@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDGE3 OVT — Jackson II Build</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --brand-dark:   #0A0F1C;
+    --brand-dark-2: #0E1320;
+    --brand-white:  #FFFFFF;
+    --brand-green:  #1AB874;
+    --brand-blue:   #3B82F6;
+    --brand-text:   #E8EDF5;
+    --brand-muted:  #8896AB;
+    --brand-line:   #1F2738;
+    --status-amber: #E8B339;
+  }
+  * { box-sizing: border-box; }
+  html,body { margin:0; padding:0; background: var(--brand-dark); color: var(--brand-text); font: 15px/1.55 'Inter', sans-serif; min-height: 100vh; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 60px 22px; }
+  .edge3-logo { font-weight: 900; letter-spacing: -0.04em; line-height: 1; font-size: 32px; margin-bottom: 14px; }
+  .edge3-logo .e { color: var(--brand-white); }
+  .edge3-logo .three { color: var(--brand-green); }
+  .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; color: var(--status-amber); margin-bottom: 10px; }
+  h1 { font-size: clamp(28px, 5vw, 38px); color: var(--brand-white); margin: 0 0 12px; font-weight: 900; letter-spacing: -0.02em; }
+  .lede { font-size: 16px; color: #C7D3E6; margin: 0 0 36px; line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: rgba(255,255,255,0.04); border: 1px solid var(--brand-line); border-radius: 12px; padding: 22px 22px 20px; text-decoration: none; color: var(--brand-text); transition: all 0.15s; display:block; }
+  .card:hover { border-color: var(--brand-green); transform: translateY(-2px); }
+  .card .tag { font-size: 10px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--brand-green); margin-bottom: 8px; }
+  .card .ti { font-size: 18px; font-weight: 800; color: var(--brand-white); margin-bottom: 6px; }
+  .card .sub { font-size: 13px; color: var(--brand-muted); }
+  .meta { margin-top: 28px; font-size: 12px; color: var(--brand-muted); font-style: italic; }
+  .meta strong { color: var(--brand-text); font-style: normal; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="edge3-logo"><span class="e">EDGE</span><span class="three">3</span></div>
+  <div class="eyebrow">Official Visit Tour</div>
+  <h1>Kevin Jackson II · Build v1</h1>
+  <p class="lede">Three deliverables for the Jackson family. Built May 21, 2026. Expires June 4, 2026.</p>
+
+  <div class="grid">
+    <a class="card" href="risk-fit/">
+      <div class="tag">Visit reports</div>
+      <div class="ti">Risk/Fit OVT report</div>
+      <div class="sub">Maryland (full) · Oklahoma State · Kansas</div>
+    </a>
+    <a class="card" href="onboarding/">
+      <div class="tag">Family</div>
+      <div class="ti">Onboarding doc</div>
+      <div class="sub">Services + pricing + advisory team</div>
+    </a>
+    <a class="card" href="email/follow-up.md">
+      <div class="tag">Send</div>
+      <div class="ti">Follow-up email</div>
+      <div class="sub">Kenyon → Kevin Sr. + Mrs. Jackson</div>
+    </a>
+    <a class="card" href="data/db-room-snapshots.json">
+      <div class="tag">Data</div>
+      <div class="ti">DB-room snapshots</div>
+      <div class="sub">PFF 2024 · MD, OSU, KU, NTX</div>
+    </a>
+  </div>
+
+  <div class="meta">
+    <strong>Source:</strong> PFF NCAA defense 2014-2024 (53,301 rows) · MileSplit verified track PRs · Public recruiting media · EDGE3 staff research. Vision Sports Portal, LLC.
+  </div>
+</div>
+</body>
+</html>

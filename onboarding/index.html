@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to EDGE3 — Jackson Family Onboarding</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --brand-dark:   #0A0F1C;
+    --brand-dark-2: #0E1320;
+    --brand-dark-3: #161D2D;
+    --brand-white:  #FFFFFF;
+    --brand-green:  #1AB874;
+    --brand-green-d:#14965F;
+    --brand-blue:   #3B82F6;
+    --brand-text:   #E8EDF5;
+    --brand-text-dk:#1C232E;
+    --brand-muted:  #8896AB;
+    --brand-line:   #1F2738;
+    --brand-line-lt:#E4EAF2;
+    --brand-bg-lt:  #F7F9FC;
+    --status-amber: #E8B339;
+  }
+  * { box-sizing: border-box; }
+  html,body { margin:0; padding:0; }
+  body { background: var(--brand-bg-lt); color: var(--brand-text-dk); font: 15px/1.6 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  h1,h2,h3,h4 { letter-spacing: -0.015em; }
+  h1 { font-weight: 900; letter-spacing: -0.02em; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  .brandbar { background: var(--brand-dark); color: var(--brand-text); border-bottom: 1px solid var(--brand-line); padding: 14px 0; }
+  .brandbar .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; display:flex; align-items:center; justify-content:space-between; gap: 14px; flex-wrap:wrap; }
+  .edge3-logo { font-weight: 900; letter-spacing: -0.04em; line-height: 1; font-size: 24px; }
+  .edge3-logo .e { color: var(--brand-white); }
+  .edge3-logo .three { color: var(--brand-green); }
+  .brandbar-sub { font-size: 11px; text-transform: uppercase; letter-spacing: 1.6px; font-weight: 700; color: var(--brand-muted); }
+
+  .hero { background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand-dark-2) 100%); color: var(--brand-text); padding: 56px 0 48px; }
+  .hero .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; }
+  .hero-eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; color: var(--status-amber); margin-bottom: 12px; }
+  .hero h1 { font-size: clamp(32px, 5vw, 44px); color: var(--brand-white); margin: 0 0 16px; line-height: 1.1; }
+  .hero p { font-size: 17px; max-width: 720px; color: #C7D3E6; margin: 0; line-height: 1.55; }
+
+  main { max-width: 920px; margin: 0 auto; padding: 40px 22px 60px; }
+
+  .sec { background: var(--brand-white); border: 1px solid var(--brand-line-lt); border-radius: 14px; padding: 28px 30px 26px; margin-bottom: 22px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
+  .sec-num { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--brand-muted); margin-bottom: 6px; }
+  .sec h2 { font-size: 22px; font-weight: 800; margin: 0 0 14px; color: var(--brand-text-dk); }
+  .sec h3 { font-size: 16px; font-weight: 800; margin: 16px 0 8px; color: var(--brand-text-dk); }
+  .sec p { font-size: 15px; line-height: 1.6; color: #38465B; margin: 0 0 10px; }
+  .sec p:last-child { margin-bottom: 0; }
+
+  /* What you get — value list */
+  .vlist { list-style: none; padding: 0; margin: 8px 0 0; }
+  .vlist li { padding: 14px 16px 14px 50px; border-radius: 10px; background: var(--brand-bg-lt); margin-bottom: 10px; position: relative; font-size: 14px; line-height: 1.55; color: var(--brand-text-dk); }
+  .vlist li::before { content: ''; position: absolute; left: 16px; top: 18px; width: 20px; height: 20px; border-radius: 50%; background: var(--brand-green); }
+  .vlist li::after { content: '✓'; position: absolute; left: 21px; top: 16px; color: white; font-weight: 800; font-size: 14px; }
+  .vlist strong { color: var(--brand-text-dk); }
+
+  /* Pricing */
+  .pricing { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+  @media (max-width: 640px) { .pricing { grid-template-columns: 1fr; } }
+  .price-card { background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand-dark-2) 100%); color: var(--brand-text); border-radius: 12px; padding: 22px 22px 20px; border: 1px solid var(--brand-line); }
+  .price-card.recur { background: linear-gradient(135deg, var(--brand-green-d) 0%, var(--brand-green) 100%); color: var(--brand-white); border-color: var(--brand-green); }
+  .price-label { font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+  .price-value { font-size: 36px; font-weight: 900; color: var(--brand-white); line-height: 1; letter-spacing: -0.02em; }
+  .price-unit { font-size: 14px; font-weight: 600; opacity: 0.85; margin-left: 4px; }
+  .price-blurb { font-size: 13px; margin-top: 12px; opacity: 0.9; line-height: 1.5; }
+
+  /* Visit-report flow */
+  .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 12px; }
+  @media (max-width: 760px) { .flow { grid-template-columns: 1fr 1fr; } }
+  .flow-step { background: var(--brand-bg-lt); border: 1px solid var(--brand-line-lt); border-top: 4px solid var(--brand-green); border-radius: 10px; padding: 14px 14px 12px; }
+  .flow-step-num { font-size: 11px; font-weight: 800; letter-spacing: 1.3px; text-transform: uppercase; color: var(--brand-green-d); margin-bottom: 4px; }
+  .flow-step-title { font-size: 14px; font-weight: 800; color: var(--brand-text-dk); margin-bottom: 4px; }
+  .flow-step-sub { font-size: 12px; color: #38465B; line-height: 1.4; }
+
+  /* Advisory team grid */
+  .adv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 8px; }
+  @media (max-width: 720px) { .adv-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 480px) { .adv-grid { grid-template-columns: 1fr; } }
+  .adv-card { background: var(--brand-bg-lt); border: 1px solid var(--brand-line-lt); border-radius: 10px; padding: 12px 14px; }
+  .adv-name { font-size: 14px; font-weight: 800; color: var(--brand-text-dk); margin-bottom: 4px; }
+  .adv-role { font-size: 11px; font-weight: 700; color: var(--brand-green-d); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+  .adv-creds { font-size: 12px; color: #38465B; line-height: 1.4; }
+
+  /* NIL strip */
+  .nil-strip { background: var(--brand-dark); color: var(--brand-text); border-radius: 12px; padding: 22px 24px; margin-top: 8px; }
+  .nil-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .nil-title { font-size: 15px; font-weight: 800; color: var(--brand-white); margin: 0; }
+  .nil-byline { font-size: 11px; color: var(--brand-muted); }
+  .nil-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  @media (max-width: 540px) { .nil-grid { grid-template-columns: 1fr; } }
+  .nil-card { background: rgba(255,255,255,0.04); border: 1px solid var(--brand-line); border-radius: 8px; padding: 11px 13px; }
+  .nil-cat { font-size: 10px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--status-amber); margin-bottom: 5px; }
+  .nil-headline { font-size: 13px; font-weight: 700; color: var(--brand-white); line-height: 1.35; }
+
+  /* Footer */
+  .exp-footer { background: var(--brand-dark); color: var(--brand-text); padding: 18px 0; border-top: 1px solid var(--brand-line); }
+  .exp-footer .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .exp-key { font-family: 'SFMono-Regular', ui-monospace, Menlo, monospace; font-size: 12px; color: var(--brand-green); font-weight: 700; letter-spacing: 0.5px; background: rgba(26,184,116,0.10); padding: 7px 11px; border-radius: 6px; border: 1px solid rgba(26,184,116,0.30); }
+  .exp-meta { font-size: 11px; color: var(--brand-muted); }
+  .exp-meta strong { color: var(--brand-text); }
+</style>
+</head>
+<body>
+
+<header class="brandbar">
+  <div class="wrap">
+    <div style="display:flex;align-items:center;gap:14px;">
+      <span class="edge3-logo"><span class="e">EDGE</span><span class="three">3</span></span>
+      <span class="brandbar-sub">Family Onboarding · Jackson II</span>
+    </div>
+    <span style="font-size:11px;color:var(--brand-muted);">May 2026</span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-eyebrow">Welcome to EDGE3, Jackson family</div>
+    <h1>The operating system for your son's recruitment.</h1>
+    <p>You hire the agent. You pick the school. You pay the bills. The OS should be yours. This is what onboarding gets you, what it costs, and how the visit reports work.</p>
+  </div>
+</section>
+
+<main>
+
+<!-- 01 — What EDGE3 is -->
+<section class="sec">
+  <div class="sec-num">01 · What EDGE3 is</div>
+  <h2>The family's seat at the table</h2>
+  <p>EDGE3 is not an agent. We don't sign with schools. We don't take a piece of NIL deals. We build the decision intelligence the family uses to evaluate every staff, every scheme, every offer.</p>
+  <p>We are former professional athletes and coaches who built the fix to a problem we lived through. Same team. Better information. Better deal.</p>
+</section>
+
+<!-- 02 — What the Jackson family gets -->
+<section class="sec">
+  <div class="sec-num">02 · What the Jackson family gets</div>
+  <h2>Five things — for the next 12 months</h2>
+  <ul class="vlist">
+    <li><strong>Kevin's digital wallet.</strong> Profile, tape, measurables, track PRs, offer board, NIL history. Travels with him — controlled by you.</li>
+    <li><strong>Pre-visit Risk/Fit per school.</strong> Like the Maryland sample you've seen. Built fresh for each official visit. Staff map, scheme, room opportunity, fit grade, questions to ask.</li>
+    <li><strong>In-visit question packets.</strong> The five questions to ask the head coach, the five to ask the position coach, the five for the player-personnel director. Coach-tested.</li>
+    <li><strong>Post-visit debrief + refinement.</strong> What changed? What did you learn? Update the wallet. Re-grade the school. Sharpen the next visit.</li>
+    <li><strong>Ongoing NIL + system monitoring.</strong> Matt Reinhart's NIL Monitor feed (legislation, litigation, enforcement) personalized to Kevin's school slate.</li>
+  </ul>
+</section>
+
+<!-- 03 — Pricing -->
+<section class="sec">
+  <div class="sec-num">03 · Services + Pricing</div>
+  <h2>Simple. Two numbers.</h2>
+  <div class="pricing">
+    <div class="price-card">
+      <div class="price-label">Onboarding · one-time</div>
+      <div class="price-value">$1,500</div>
+      <div class="price-blurb">Wallet build, baseline scorecard, first Risk/Fit report (Maryland — the sample already in your inbox).</div>
+    </div>
+    <div class="price-card recur">
+      <div class="price-label">Monthly · service</div>
+      <div class="price-value">$500<span class="price-unit">/mo</span></div>
+      <div class="price-blurb">Pre-visit reports, post-visit refinement, NIL/system monitoring, family check-ins. Pause or cancel any time.</div>
+    </div>
+  </div>
+  <p style="margin-top:18px;font-size:13px;color:var(--brand-muted);font-style:italic;">No commission on offers. No revenue share on NIL deals. No school referral fees. EDGE3 works for the family.</p>
+</section>
+
+<!-- 04 — How the visit reports work -->
+<section class="sec">
+  <div class="sec-num">04 · How the visit reports work</div>
+  <h2>Five steps per official visit</h2>
+  <div class="flow">
+    <div class="flow-step">
+      <div class="flow-step-num">Step 1</div>
+      <div class="flow-step-title">Profile</div>
+      <div class="flow-step-sub">Kevin's wallet — pulled in. Position projection set for this school.</div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-step-num">Step 2</div>
+      <div class="flow-step-title">Staff + Scheme</div>
+      <div class="flow-step-sub">HC, DC, position coach. Scheme identity. What the position actually does on the field.</div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-step-num">Step 3</div>
+      <div class="flow-step-title">Room</div>
+      <div class="flow-step-sub">Snap-count depth chart (PFF). Who's in front, who departs, where the opening is.</div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-step-num">Step 4</div>
+      <div class="flow-step-title">Fit Grade</div>
+      <div class="flow-step-sub">Five-axis score. Plain letter (A/B/C). With the rationale, not just the letter.</div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-step-num">Step 5</div>
+      <div class="flow-step-title">Questions</div>
+      <div class="flow-step-sub">5-7 specific asks for that staff. Take them into the visit. Bring the answers back.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 — Advisory team -->
+<section class="sec">
+  <div class="sec-num">05 · Who's behind it</div>
+  <h2>Founders + advisors</h2>
+  <div class="adv-grid">
+    <div class="adv-card"><div class="adv-name">Kenyon Rasheed</div><div class="adv-role">Founder + CEO</div><div class="adv-creds">Former NFL fullback (Giants, Jets). 25 years in the room.</div></div>
+    <div class="adv-card"><div class="adv-name">Brian Jones</div><div class="adv-role">Co-founder</div><div class="adv-creds">Former NFL LB. CBS Sports college football analyst.</div></div>
+    <div class="adv-card"><div class="adv-name">Matt Reinhart</div><div class="adv-role">Operations · NIL Monitor</div><div class="adv-creds">14-year NFL League Office veteran. Built nilmonitor.com.</div></div>
+    <div class="adv-card"><div class="adv-name">Warren Sapp</div><div class="adv-role">Advisor</div><div class="adv-creds">Hall of Fame DT. Super Bowl champion.</div></div>
+    <div class="adv-card"><div class="adv-name">Jonathan Hayes</div><div class="adv-role">Advisor</div><div class="adv-creds">3x AFC Champion TE / TEs coach. 30+ years pro / college.</div></div>
+    <div class="adv-card"><div class="adv-name">Anthony Lynn</div><div class="adv-role">Advisor</div><div class="adv-creds">Former NFL head coach (LAC). 30 years coaching.</div></div>
+    <div class="adv-card"><div class="adv-name">Gary Payton</div><div class="adv-role">Advisor</div><div class="adv-creds">Hall of Fame guard. Olympic gold medalist.</div></div>
+    <div class="adv-card"><div class="adv-name">Horace Grant + Robert Horry</div><div class="adv-role">Advisors</div><div class="adv-creds">Combined 11 NBA championships.</div></div>
+    <div class="adv-card"><div class="adv-name">Will Anderson Jr.</div><div class="adv-role">Investor + proof point</div><div class="adv-creds">Houston Texans LB. 2x Defensive Rookie of the Year voting.</div></div>
+  </div>
+</section>
+
+<!-- 06 — NIL Monitor preview -->
+<section class="sec">
+  <div class="sec-num">06 · NIL Monitor · sample week</div>
+  <h2>What you see, weekly</h2>
+  <div class="nil-strip">
+    <div class="nil-head">
+      <h3 class="nil-title">Curated by Matt Reinhart</h3>
+      <span class="nil-byline">nilmonitor.com · personalized to your school slate</span>
+    </div>
+    <div class="nil-grid">
+      <div class="nil-card"><div class="nil-cat">Federal · Legislation</div><div class="nil-headline">SCORE Act revival in Congress — NCAA / Power-4 unified standard push</div></div>
+      <div class="nil-card"><div class="nil-cat">House Settlement</div><div class="nil-headline">Revenue-share cap at $20.5M per school, Year 1 effective</div></div>
+      <div class="nil-card"><div class="nil-cat">Enforcement</div><div class="nil-headline">Deloitte NIL Go clearinghouse · Q2 review thresholds tightened</div></div>
+      <div class="nil-card"><div class="nil-cat">Collective Activity</div><div class="nil-headline">Big 12 collective restructures under EAS framework</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 — How to start -->
+<section class="sec" style="background: var(--brand-dark); color: var(--brand-text); border-color: var(--brand-line);">
+  <div class="sec-num" style="color: var(--brand-muted);">07 · Start onboarding</div>
+  <h2 style="color: var(--brand-white);">Next step — your call</h2>
+  <p style="color: #C7D3E6;">Reply to Kenyon's email with: (1) Kevin's preferred position framing across the three schools, (2) any track PRs we haven't already pulled, (3) confirmation of the Maryland visit logistics. Onboarding turns around within 48 hours of confirmation.</p>
+  <p style="color: #C7D3E6;">Maryland Risk/Fit is already built and in your inbox. Oklahoma State and Kansas full reports unlock the day onboarding clears.</p>
+</section>
+
+</main>
+
+<footer class="exp-footer">
+  <div class="wrap">
+    <span class="exp-key">EDGE3-KJII2027-0521-ONB</span>
+    <span class="exp-meta">Built <strong>May 21, 2026</strong> · Expires <strong>June 4, 2026</strong> (14 days) · Vision Sports Portal, LLC · EDGE3 Athlete Intelligence</span>
+  </div>
+</footer>
+
+</body>
+</html>

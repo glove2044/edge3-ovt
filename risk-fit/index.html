@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Jackson II — Official Visit Tour · Risk/Fit · EDGE3</title>
+<meta name="description" content="Pre-visit Risk/Fit intelligence for Kevin Jackson II's Maryland, Oklahoma State, and Kansas official visits.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --brand-dark:     #0A0F1C;
+    --brand-dark-2:   #0E1320;
+    --brand-dark-3:   #161D2D;
+    --brand-white:    #FFFFFF;
+    --brand-green:    #1AB874;
+    --brand-green-d:  #14965F;
+    --brand-blue:     #3B82F6;
+    --brand-blue-soft:#DBEAFE;
+    --brand-text:     #E8EDF5;
+    --brand-text-dk:  #1C232E;
+    --brand-muted:    #8896AB;
+    --brand-line:     #1F2738;
+    --brand-line-lt:  #E4EAF2;
+    --brand-bg-lt:    #F7F9FC;
+    --status-red:     #D33F49;
+    --status-amber:   #E8B339;
+    --status-green:   #1AB874;
+    /* Per-program accents */
+    --md-red:         #E03A3E;
+    --md-gold:        #FFD520;
+    --osu-orange:     #FF7300;
+    --ku-blue:        #0051BA;
+    --ku-crimson:     #E8000D;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { background: var(--brand-bg-lt); color: var(--brand-text-dk); font: 15px/1.55 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  h1,h2,h3,h4 { letter-spacing: -0.015em; }
+  h1 { font-weight: 800; letter-spacing: -0.02em; }
+  .num { font-variant-numeric: tabular-nums; font-weight: 800; }
+
+  /* ----- Top brand bar ----- */
+  .brandbar { background: var(--brand-dark); color: var(--brand-text); border-bottom: 1px solid var(--brand-line); position: sticky; top: 0; z-index: 100; }
+  .brandbar .wrap { max-width: 1180px; margin: 0 auto; padding: 14px 22px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  .edge3-logo { font-weight: 900; letter-spacing: -0.04em; line-height: 1; font-size: 24px; }
+  .edge3-logo .e { color: var(--brand-white); }
+  .edge3-logo .three { color: var(--brand-green); }
+  .brandbar-sub { font-size: 11px; text-transform: uppercase; letter-spacing: 1.6px; font-weight: 700; color: var(--brand-muted); }
+  .brandbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .chip { font-size: 11px; font-weight: 700; padding: 5px 11px; border-radius: 14px; background: rgba(26,184,116,0.12); color: var(--brand-green); border: 1px solid rgba(26,184,116,0.35); text-transform: uppercase; letter-spacing: 1.2px; }
+  .chip.muted { background: rgba(255,255,255,0.06); color: var(--brand-muted); border-color: var(--brand-line); }
+
+  /* ----- Athlete hero ----- */
+  .athlete-hero { background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand-dark-2) 60%, var(--brand-dark-3) 100%); color: var(--brand-text); padding: 32px 0 28px; border-bottom: 1px solid var(--brand-line); }
+  .athlete-hero .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+  .ah-row { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: start; }
+  @media (max-width: 880px) { .ah-row { grid-template-columns: 1fr; } }
+  .ah-eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; color: var(--status-amber); margin-bottom: 8px; }
+  .ah-name { font-size: clamp(30px, 4.8vw, 44px); font-weight: 900; color: var(--brand-white); margin: 0 0 10px; line-height: 1.05; }
+  .ah-line { color: #C7D3E6; font-size: 16px; margin: 0 0 18px; }
+  .ah-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 4px; }
+  @media (max-width: 600px) { .ah-grid { grid-template-columns: repeat(2, 1fr); } }
+  .ah-stat { background: rgba(255,255,255,0.04); border: 1px solid var(--brand-line); padding: 12px 14px; border-radius: 10px; }
+  .ah-stat-lbl { font-size: 10px; font-weight: 700; letter-spacing: 1.3px; text-transform: uppercase; color: var(--brand-muted); margin-bottom: 6px; }
+  .ah-stat-val { font-size: 18px; font-weight: 800; color: var(--brand-white); }
+  .ah-stat-sub { font-size: 11px; color: var(--brand-muted); margin-top: 2px; }
+
+  .ah-card { background: rgba(255,255,255,0.03); border: 1px solid var(--brand-line); border-radius: 14px; padding: 18px 18px 16px; }
+  .ah-card-title { font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--brand-green); margin-bottom: 10px; }
+  .ah-card-line { font-size: 14px; color: var(--brand-text); margin-bottom: 6px; line-height: 1.45; }
+  .ah-card-meta { font-size: 11.5px; color: var(--brand-muted); margin-top: 8px; }
+
+  .offer-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+  .offer-chip { font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 6px; background: rgba(26,184,116,0.14); color: #95E5BD; border: 1px solid rgba(26,184,116,0.35); }
+  .offer-chip.visit { background: rgba(232,179,57,0.14); color: #F2D78D; border-color: rgba(232,179,57,0.4); }
+
+  /* ----- Tab nav ----- */
+  .tabnav { background: var(--brand-white); border-bottom: 1px solid var(--brand-line-lt); position: sticky; top: 53px; z-index: 90; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
+  .tabnav .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; display: flex; gap: 0; overflow-x: auto; }
+  .tab-btn { flex: 1 1 0; min-width: 180px; padding: 18px 18px 16px; background: none; border: 0; border-bottom: 4px solid transparent; cursor: pointer; font: inherit; text-align: left; color: var(--brand-text-dk); transition: all 0.15s; }
+  .tab-btn:hover { background: var(--brand-bg-lt); }
+  .tab-btn.active { border-bottom-color: var(--brand-green); }
+  .tab-btn .tb-school { font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--brand-muted); }
+  .tab-btn.active .tb-school { color: var(--brand-green); }
+  .tab-btn .tb-line { font-size: 15px; font-weight: 700; margin-top: 4px; color: var(--brand-text-dk); }
+  .tab-btn .tb-date { font-size: 12px; color: var(--brand-muted); margin-top: 2px; }
+
+  main { max-width: 1180px; margin: 0 auto; padding: 28px 22px 60px; }
+
+  /* ----- Tab content ----- */
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* Program hero strip */
+  .ph-strip { display: grid; grid-template-columns: 1.5fr 1fr; gap: 22px; align-items: stretch; padding: 26px 26px; border-radius: 16px; color: var(--brand-white); margin-bottom: 24px; position: relative; overflow: hidden; }
+  @media (max-width: 800px) { .ph-strip { grid-template-columns: 1fr; } }
+  .ph-strip.maryland { background: linear-gradient(135deg, #1a0507 0%, #C8102E 50%, #FFD520 130%); }
+  .ph-strip.osu { background: linear-gradient(135deg, #1a0a00 0%, #FF7300 65%, #000000 130%); }
+  .ph-strip.kansas { background: linear-gradient(135deg, #001a40 0%, #0051BA 55%, #E8000D 130%); }
+  .ph-head { font-size: 11px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; opacity: 0.85; margin-bottom: 6px; }
+  .ph-name { font-size: clamp(26px, 3.8vw, 34px); font-weight: 900; letter-spacing: -0.02em; line-height: 1.05; margin: 0 0 8px; }
+  .ph-vis { font-size: 14px; opacity: 0.92; margin: 0 0 14px; }
+  .ph-fits { display: flex; gap: 10px; flex-wrap: wrap; }
+  .ph-tag { font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; background: rgba(0,0,0,0.45); padding: 5px 11px; border-radius: 14px; }
+  .ph-right { background: rgba(0,0,0,0.55); border-radius: 12px; padding: 18px; display: flex; align-items: center; gap: 18px; backdrop-filter: blur(8px); }
+  .ph-grade { width: 90px; height: 90px; border-radius: 18px; display: flex; align-items: center; justify-content: center; font-size: 50px; font-weight: 900; line-height: 1; flex-shrink: 0; box-shadow: 0 4px 14px rgba(0,0,0,0.35); }
+  .ph-grade.A { background: var(--status-green); color: #0a3d24; }
+  .ph-grade.Aminus { background: linear-gradient(135deg, #1AB874, #14965F); color: #0a3d24; }
+  .ph-grade.B { background: var(--status-amber); color: #4a3a07; }
+  .ph-grade.Bplus { background: linear-gradient(135deg, #1AB874 30%, #E8B339 100%); color: #2a1f02; }
+  .ph-grade-info-lbl { font-size: 10px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; opacity: 0.7; margin-bottom: 5px; }
+  .ph-grade-info-val { font-size: 14px; font-weight: 700; line-height: 1.35; }
+  .ph-grade-info-sub { font-size: 11.5px; opacity: 0.85; margin-top: 4px; }
+
+  /* Section + cards */
+  .sec { background: var(--brand-white); border: 1px solid var(--brand-line-lt); border-radius: 14px; padding: 22px 24px 22px; margin-bottom: 22px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
+  .sec-head { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+  .sec-num { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--brand-muted); }
+  .sec-title { font-size: 19px; font-weight: 800; color: var(--brand-text-dk); margin: 0; }
+  .sec-byline { font-size: 12px; color: var(--brand-muted); margin-left: auto; }
+
+  /* Two-col within section */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  @media (max-width: 860px) { .two-col { grid-template-columns: 1fr; } }
+
+  /* How Kevin Fits */
+  .fit-projection { font-size: 17px; font-weight: 700; line-height: 1.5; color: var(--brand-text-dk); margin-bottom: 10px; }
+  .fit-projection strong { color: var(--brand-green-d); }
+  .fit-rationale { font-size: 14px; color: #38465B; line-height: 1.55; }
+
+  /* Fit radar (SVG) */
+  .radar-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: center; }
+  @media (max-width: 720px) { .radar-wrap { grid-template-columns: 1fr; } }
+  .radar-legend { display: flex; flex-direction: column; gap: 9px; }
+  .radar-leg-row { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+  .radar-leg-label { flex: 1; font-weight: 600; color: var(--brand-text-dk); }
+  .radar-leg-track { flex: 1.4; height: 7px; background: var(--brand-line-lt); border-radius: 4px; overflow: hidden; }
+  .radar-leg-fill { height: 100%; border-radius: 4px; }
+  .rf-md { background: var(--md-red); }
+  .rf-osu { background: var(--osu-orange); }
+  .rf-ku { background: var(--ku-blue); }
+  .radar-leg-score { width: 36px; text-align: right; font-weight: 800; color: var(--brand-text-dk); }
+
+  /* Staff map */
+  .staff-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  @media (max-width: 800px) { .staff-grid { grid-template-columns: 1fr; } }
+  .staff-card { background: var(--brand-bg-lt); border: 1px solid var(--brand-line-lt); border-radius: 12px; padding: 14px 16px; border-top: 4px solid var(--brand-green); }
+  .staff-card.md { border-top-color: var(--md-red); }
+  .staff-card.osu { border-top-color: var(--osu-orange); }
+  .staff-card.ku { border-top-color: var(--ku-blue); }
+  .staff-role { font-size: 10px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--brand-muted); margin-bottom: 4px; }
+  .staff-name { font-size: 16px; font-weight: 800; color: var(--brand-text-dk); margin-bottom: 6px; }
+  .staff-creds { font-size: 12.5px; color: #38465B; line-height: 1.45; }
+
+  /* Room opportunity — depth chart */
+  .dc-wrap { margin-top: 6px; }
+  .dc-legend { display: flex; gap: 16px; font-size: 11.5px; margin-bottom: 14px; color: var(--brand-muted); }
+  .dc-legend-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
+  .dot-leaving { background: var(--status-red); }
+  .dot-returning { background: var(--brand-blue); }
+  .dot-incoming { background: var(--status-amber); }
+  .dot-opening { background: var(--status-green); }
+  .dc-row { display: grid; grid-template-columns: 150px 1fr 70px 80px; gap: 10px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--brand-line-lt); font-size: 13px; }
+  .dc-row:last-child { border-bottom: none; }
+  .dc-name { font-weight: 700; color: var(--brand-text-dk); }
+  .dc-name .dc-pos { font-size: 10.5px; font-weight: 600; color: var(--brand-muted); margin-left: 5px; }
+  .dc-bar-track { height: 9px; background: var(--brand-line-lt); border-radius: 4px; overflow: hidden; }
+  .dc-bar-fill { height: 100%; border-radius: 4px; }
+  .dc-bar-fill.leaving { background: var(--status-red); opacity: 0.85; }
+  .dc-bar-fill.returning { background: var(--brand-blue); }
+  .dc-bar-fill.incoming { background: var(--status-amber); }
+  .dc-snaps { font-weight: 700; color: var(--brand-text-dk); text-align: right; font-variant-numeric: tabular-nums; }
+  .dc-tag { font-size: 10px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; padding: 3px 8px; border-radius: 5px; text-align: center; }
+  .tag-leaving { background: rgba(211,63,73,0.12); color: var(--status-red); }
+  .tag-returning { background: rgba(59,130,246,0.12); color: var(--brand-blue); }
+  .tag-incoming { background: rgba(232,179,57,0.16); color: #B87A07; }
+  .dc-callout { margin-top: 14px; padding: 12px 14px; background: rgba(26,184,116,0.08); border-left: 3px solid var(--brand-green); border-radius: 6px; font-size: 13px; color: var(--brand-text-dk); line-height: 1.5; }
+  .dc-callout strong { color: var(--brand-green-d); }
+
+  /* Comp player arc */
+  .comp-wrap { background: var(--brand-bg-lt); border: 1px solid var(--brand-line-lt); border-radius: 12px; padding: 16px 18px; }
+  .comp-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 8px; flex-wrap: wrap; gap: 8px; }
+  .comp-name { font-size: 17px; font-weight: 800; color: var(--brand-text-dk); }
+  .comp-meta { font-size: 12px; color: var(--brand-muted); }
+  .comp-chart { margin-top: 6px; }
+
+  /* Pipeline / Signature stat */
+  .pipe-card { background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand-dark-2) 100%); color: var(--brand-text); border-radius: 14px; padding: 22px 24px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; }
+  .pipe-num { font-size: 60px; font-weight: 900; color: var(--brand-green); line-height: 1; letter-spacing: -0.03em; }
+  .pipe-num.maryland { color: var(--md-gold); }
+  .pipe-num.osu { color: var(--osu-orange); }
+  .pipe-num.kansas { color: #79C1FF; }
+  .pipe-body-lbl { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--brand-muted); margin-bottom: 6px; }
+  .pipe-body-val { font-size: 18px; font-weight: 700; color: var(--brand-white); line-height: 1.35; }
+  .pipe-body-sub { font-size: 13px; color: #C7D3E6; margin-top: 8px; line-height: 1.45; }
+
+  /* Questions to ask */
+  .q-list { margin: 4px 0 0; padding: 0; list-style: none; counter-reset: q; }
+  .q-list li { counter-increment: q; padding: 12px 14px 12px 48px; position: relative; border-bottom: 1px solid var(--brand-line-lt); font-size: 14px; line-height: 1.5; color: var(--brand-text-dk); }
+  .q-list li:last-child { border-bottom: none; }
+  .q-list li::before { content: counter(q); position: absolute; left: 14px; top: 12px; width: 24px; height: 24px; border-radius: 50%; background: var(--brand-dark); color: var(--brand-white); font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+
+  /* Gated sections (OSU + KU teasers) */
+  .gated { background: linear-gradient(135deg, #FAFCFF 0%, #F0F4FA 100%); border: 1.5px dashed var(--brand-blue); border-radius: 14px; padding: 18px 22px; margin-bottom: 14px; }
+  .gated-tag { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--brand-blue); padding: 4px 9px; background: var(--brand-blue-soft); border-radius: 6px; margin-bottom: 8px; }
+  .gated-title { font-size: 16px; font-weight: 800; color: var(--brand-text-dk); margin: 0 0 6px; }
+  .gated-blurb { font-size: 13.5px; color: #38465B; margin: 0 0 8px; line-height: 1.5; }
+  .gated-foot { font-size: 11.5px; color: var(--brand-muted); font-style: italic; }
+  .gated-foot strong { color: var(--brand-green-d); font-style: normal; }
+
+  /* NIL Monitor strip */
+  .nil-strip { background: var(--brand-dark); color: var(--brand-text); border-radius: 14px; padding: 22px 24px; margin-bottom: 22px; }
+  .nil-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .nil-title { font-size: 16px; font-weight: 800; color: var(--brand-white); margin: 0; }
+  .nil-byline { font-size: 11px; color: var(--brand-muted); }
+  .nil-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  @media (max-width: 820px) { .nil-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 480px) { .nil-grid { grid-template-columns: 1fr; } }
+  .nil-card { background: rgba(255,255,255,0.04); border: 1px solid var(--brand-line); border-radius: 10px; padding: 13px 14px; }
+  .nil-cat { font-size: 10px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--status-amber); margin-bottom: 6px; }
+  .nil-headline { font-size: 13px; font-weight: 700; color: var(--brand-white); line-height: 1.35; margin-bottom: 4px; }
+  .nil-meta { font-size: 11px; color: var(--brand-muted); }
+
+  /* Footnotes */
+  .notes { font-size: 12px; color: var(--brand-muted); line-height: 1.55; padding: 14px 16px; background: var(--brand-bg-lt); border-radius: 10px; border-left: 3px solid var(--brand-line-lt); margin-bottom: 22px; }
+  .notes strong { color: var(--brand-text-dk); }
+
+  /* Expiration footer */
+  .exp-footer { background: var(--brand-dark); color: var(--brand-text); padding: 18px 0; border-top: 1px solid var(--brand-line); }
+  .exp-footer .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .exp-key { font-family: 'SFMono-Regular', ui-monospace, Menlo, monospace; font-size: 12px; color: var(--brand-green); font-weight: 700; letter-spacing: 0.5px; background: rgba(26,184,116,0.10); padding: 7px 11px; border-radius: 6px; border: 1px solid rgba(26,184,116,0.30); }
+  .exp-meta { font-size: 11px; color: var(--brand-muted); }
+  .exp-meta strong { color: var(--brand-text); }
+
+  /* Misc */
+  .anchor-pad { scroll-margin-top: 120px; }
+</style>
+</head>
+<body>
+
+<!-- ============= TOP BRAND BAR ============= -->
+<header class="brandbar">
+  <div class="wrap">
+    <div style="display:flex;align-items:center;gap:14px;">
+      <span class="edge3-logo"><span class="e">EDGE</span><span class="three">3</span></span>
+      <span class="brandbar-sub">Official Visit Tour · Risk/Fit</span>
+    </div>
+    <div class="brandbar-right">
+      <span class="chip">Class of 2027</span>
+      <span class="chip muted">Confidential · Family read</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============= ATHLETE HERO ============= -->
+<section class="athlete-hero">
+  <div class="wrap">
+    <div class="ah-row">
+      <div>
+        <div class="ah-eyebrow">Athlete</div>
+        <h1 class="ah-name">Kevin Jackson II</h1>
+        <p class="ah-line">Defensive Back · #21 · Shadow Creek HS (Pearland, TX) · Class of 2027 · Second-generation athlete</p>
+
+        <div class="ah-grid">
+          <div class="ah-stat">
+            <div class="ah-stat-lbl">Height / Weight</div>
+            <div class="ah-stat-val">6'1" · 175</div>
+            <div class="ah-stat-sub">Family-confirmed</div>
+          </div>
+          <div class="ah-stat">
+            <div class="ah-stat-lbl">GPA</div>
+            <div class="ah-stat-val">4.7</div>
+            <div class="ah-stat-sub">Self-listed</div>
+          </div>
+          <div class="ah-stat">
+            <div class="ah-stat-lbl">247 Composite</div>
+            <div class="ah-stat-val">84</div>
+            <div class="ah-stat-sub">Evaluation active</div>
+          </div>
+          <div class="ah-stat">
+            <div class="ah-stat-lbl">Hudl</div>
+            <div class="ah-stat-val">Junior tape</div>
+            <div class="ah-stat-sub">32 tk · 4 PBU · 1 FF</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ah-card">
+        <div class="ah-card-title">Two-sport — Track signals</div>
+        <div class="ah-card-line"><strong style="color:#fff;">400m PR · 49.42</strong> <span style="color:var(--brand-muted);">— P4-grade DB speed-endurance</span></div>
+        <div class="ah-card-line"><strong style="color:#fff;">Long Jump PR · 24'1"</strong> <span style="color:var(--brand-muted);">— Top-tier explosive index</span></div>
+        <div class="ah-card-line"><strong style="color:#fff;">200m · 23.66 · 60m · 7.63</strong></div>
+        <div class="ah-card-meta">MileSplit · TX Class of 2027 Top Long Jump (May 2026)</div>
+
+        <div style="height:14px;"></div>
+
+        <div class="ah-card-title">Active offers · Family-confirmed</div>
+        <div class="offer-row">
+          <span class="offer-chip visit">Maryland · 5/27 visit</span>
+          <span class="offer-chip visit">Oklahoma State · visit</span>
+          <span class="offer-chip visit">Kansas · visit</span>
+          <span class="offer-chip">Kentucky</span>
+          <span class="offer-chip">Texas Tech</span>
+          <span class="offer-chip">UCLA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= TAB NAV ============= -->
+<nav class="tabnav">
+  <div class="wrap">
+    <button class="tab-btn active" data-tab="md">
+      <div class="tb-school">Visit 1 · Maryland</div>
+      <div class="tb-line">Safety projection</div>
+      <div class="tb-date">Wed, May 27 · College Park, MD</div>
+    </button>
+    <button class="tab-btn" data-tab="osu">
+      <div class="tb-school">Visit 2 · Oklahoma State</div>
+      <div class="tb-line">Star / Nickel projection</div>
+      <div class="tb-date">Stillwater, OK</div>
+    </button>
+    <button class="tab-btn" data-tab="ku">
+      <div class="tb-school">Visit 3 · Kansas</div>
+      <div class="tb-line">Cornerback projection</div>
+      <div class="tb-date">Lawrence, KS</div>
+    </button>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============================================================= -->
+<!-- ================= MARYLAND TAB — FULL BUILD ================= -->
+<!-- ============================================================= -->
+<section class="tab-panel active" id="tab-md">
+
+  <!-- Program hero strip -->
+  <div class="ph-strip maryland">
+    <div>
+      <div class="ph-head">Visit 1 of 3 · Wednesday, May 27, 2026</div>
+      <h2 class="ph-name">Maryland Terrapins</h2>
+      <div class="ph-vis">Locksley · Year 8 · Big Ten · College Park, MD</div>
+      <div class="ph-fits">
+        <span class="ph-tag">Free Safety · Primary</span>
+        <span class="ph-tag">Nickel · Secondary</span>
+        <span class="ph-tag">Special Teams · Gunner</span>
+      </div>
+    </div>
+    <div class="ph-right">
+      <div class="ph-grade Aminus">A−</div>
+      <div>
+        <div class="ph-grade-info-lbl">Program Fit</div>
+        <div class="ph-grade-info-val">DB-developer brand. Open 2027 safety pipeline. NFL-grade staff.</div>
+        <div class="ph-grade-info-sub">Watch item · Locksley results pressure</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- How Kevin Fits -->
+  <section class="sec anchor-pad">
+    <div class="sec-head">
+      <div class="sec-num">01 · How Kevin Fits</div>
+      <h3 class="sec-title">A Free Safety with sprinter range, sliding into a vacated room</h3>
+    </div>
+    <div class="fit-projection">Projects as <strong>Maryland's Free Safety of the future</strong>, with a Year-1 nickel package role and special-teams gunner snaps inside the special-teams unit Abdul-Rahim already coaches.</div>
+    <div class="fit-rationale">Sub-50 400m closes deep-third hashes. The 24-foot long jump signals the explosive index that translates to break-on-ball at the snap. Three high-volume safeties from 2024 (Trader Jr., Huskey, Miller) are gone; the room is rebuilding around Lavain Scruggs and Brandon Jacob Jr. — both unlikely to lock down Free Safety long-term given 2024 snap distribution.</div>
+  </section>
+
+  <!-- Fit Radar -->
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">02 · Fit Radar</div>
+      <h3 class="sec-title">Five-axis scheme + room + brand fit</h3>
+    </div>
+    <div class="radar-wrap">
+      <!-- Inline SVG radar -->
+      <svg viewBox="-130 -130 260 260" width="100%" height="280" role="img" aria-label="Maryland fit radar">
+        <!-- grid -->
+        <g stroke="#E4EAF2" stroke-width="1" fill="none">
+          <polygon points="0,-100 95.1,-30.9 58.8,80.9 -58.8,80.9 -95.1,-30.9" />
+          <polygon points="0,-75 71.3,-23.2 44.1,60.6 -44.1,60.6 -71.3,-23.2" />
+          <polygon points="0,-50 47.6,-15.5 29.4,40.5 -29.4,40.5 -47.6,-15.5" />
+          <polygon points="0,-25 23.8,-7.7 14.7,20.2 -14.7,20.2 -23.8,-7.7" />
+        </g>
+        <!-- axes -->
+        <g stroke="#E4EAF2" stroke-width="1">
+          <line x1="0" y1="0" x2="0" y2="-100" />
+          <line x1="0" y1="0" x2="95.1" y2="-30.9" />
+          <line x1="0" y1="0" x2="58.8" y2="80.9" />
+          <line x1="0" y1="0" x2="-58.8" y2="80.9" />
+          <line x1="0" y1="0" x2="-95.1" y2="-30.9" />
+        </g>
+        <!-- data: Scheme 78, Physical 90, Room 92, Pipeline 95, Staff 85 -->
+        <polygon points="0,-78 85.6,-27.8 54.1,74.4 -49.4,67.9 -80.8,-26.3"
+                 fill="rgba(224,58,62,0.22)" stroke="#E03A3E" stroke-width="2.5"/>
+        <!-- vertex dots -->
+        <g fill="#E03A3E">
+          <circle cx="0" cy="-78" r="4.5"/>
+          <circle cx="85.6" cy="-27.8" r="4.5"/>
+          <circle cx="54.1" cy="74.4" r="4.5"/>
+          <circle cx="-49.4" cy="67.9" r="4.5"/>
+          <circle cx="-80.8" cy="-26.3" r="4.5"/>
+        </g>
+        <!-- axis labels -->
+        <g font-size="11" font-family="Inter" font-weight="700" fill="#1C232E" text-anchor="middle">
+          <text x="0" y="-110">Scheme</text>
+          <text x="113" y="-30">Physical</text>
+          <text x="70" y="98">Room</text>
+          <text x="-70" y="98">Pipeline</text>
+          <text x="-113" y="-30">Staff</text>
+        </g>
+      </svg>
+      <div class="radar-legend">
+        <div class="radar-leg-row">
+          <span class="radar-leg-label">Scheme alignment</span>
+          <span class="radar-leg-track"><span class="radar-leg-fill rf-md" style="width:78%"></span></span>
+          <span class="radar-leg-score">78</span>
+        </div>
+        <div class="radar-leg-row">
+          <span class="radar-leg-label">Physical fit</span>
+          <span class="radar-leg-track"><span class="radar-leg-fill rf-md" style="width:90%"></span></span>
+          <span class="radar-leg-score">90</span>
+        </div>
+        <div class="radar-leg-row">
+          <span class="radar-leg-label">Room opportunity</span>
+          <span class="radar-leg-track"><span class="radar-leg-fill rf-md" style="width:92%"></span></span>
+          <span class="radar-leg-score">92</span>
+        </div>
+        <div class="radar-leg-row">
+          <span class="radar-leg-label">NFL pipeline</span>
+          <span class="radar-leg-track"><span class="radar-leg-fill rf-md" style="width:95%"></span></span>
+          <span class="radar-leg-score">95</span>
+        </div>
+        <div class="radar-leg-row">
+          <span class="radar-leg-label">Staff stability</span>
+          <span class="radar-leg-track"><span class="radar-leg-fill rf-md" style="width:85%"></span></span>
+          <span class="radar-leg-score">85</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Staff Map -->
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">03 · Staff Map</div>
+      <h3 class="sec-title">Who Kevin would actually work with</h3>
+    </div>
+    <div class="staff-grid">
+      <div class="staff-card md">
+        <div class="staff-role">Head Coach · Year 8</div>
+        <div class="staff-name">Mike Locksley</div>
+        <div class="staff-creds">Pressure year after back-to-back 4-8 seasons. Built the DB-pipeline brand. Personal recruiter of every Power-Five DB on the current roster.</div>
+      </div>
+      <div class="staff-card md">
+        <div class="staff-role">Defensive Coordinator · NEW 2026</div>
+        <div class="staff-name">Ted Monachino</div>
+        <div class="staff-creds">33 years of coaching · 16 years NFL (Ravens OLBs incl. Super Bowl XLVII, Colts DC '16-'17, Falcons OLBs '21-'22). NFL-multiple identity — installing now.</div>
+      </div>
+      <div class="staff-card md">
+        <div class="staff-role">Co-DC / CBs · Position Coach</div>
+        <div class="staff-name">Aazaar Abdul-Rahim</div>
+        <div class="staff-creds">Developed JC Jackson, Darnell Savage Jr., Antoine Brooks, Deonte Banks, Elijah Jones, Tarheeb Still. The DB-development brand wears his fingerprints.</div>
+      </div>
+    </div>
+    <div class="notes" style="margin-top:14px;margin-bottom:0;">
+      <strong>Safeties Coach — James Thomas Jr.</strong> · Track background (10.52 100m at Graceland). Direct recruiting hook for a sprinter-DB. He's the family's day-to-day position contact.
+    </div>
+  </section>
+
+  <!-- Room Opportunity — Depth Chart Visual -->
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">04 · Room Opportunity · 2024 PFF Depth</div>
+      <h3 class="sec-title">Where the snaps actually open up</h3>
+      <div class="sec-byline">Source · PFF NCAA defense 2024 · 17 DBs · 47 rows</div>
+    </div>
+    <div class="dc-legend">
+      <span><span class="dc-legend-dot dot-leaving"></span>Departing (NFL Draft / transfer / eligibility)</span>
+      <span><span class="dc-legend-dot dot-returning"></span>Returning to 2026 room</span>
+    </div>
+    <div class="dc-wrap">
+      <!-- Top snaps in 2024, ranked. Bars normalized to 800 max for visual clarity. -->
+      <div class="dc-row">
+        <div class="dc-name">Dante Trader Jr.<span class="dc-pos">S</span></div>
+        <div class="dc-bar-track"><span class="dc-bar-fill leaving" style="width:72%"></span></div>
+        <div class="dc-snaps">578</div>
+        <div class="dc-tag tag-leaving">'25 NFL Draft</div>
+      </div>
+      <div class="dc-row">
+        <div class="dc-name">Jalen Huskey<span class="dc-pos">S</span></div>
+        <div class="dc-bar-track"><span class="dc-bar-fill leaving" style="width:71%"></span></div>
+        <div class="dc-snaps">570</div>
+        <div class="dc-tag tag-leaving">'26 Draft Eligible</div>
+      </div>
+      <div class="dc-row">
+        <div class="dc-name">Glendon Miller<span class="dc-pos">S</span></div>
+        <div class="dc-bar-track"><span class="dc-bar-fill leaving" style="width:68%"></span></div>
+        <div class="dc-snaps">547</div>
+        <div class="dc-tag tag-leaving">Eligibility · out</div>
+      </div>
+      <div class="dc-row">
+        <div class="dc-name">Perry Fisher<span class="dc-pos">CB</span></div>
+        <div class="dc-bar-track"><span class="dc-bar-fill returning" style="width:63%"></span></div>
+        <div class="dc-snaps">501</div>
+        <div class="dc-tag tag-returning">Returning</div>
+      </div>
+      <div class="dc-row">
+        <div class="dc-name">Lavain Scruggs<span class="dc-pos">S</span></div>
+        <div class="dc-bar-track"><span class="dc-bar-fill returning" style="width:47%"></span></div>
+        <div class="dc-snaps">375</div>
+        <div class="dc-tag tag-returning">Returning</div>
+      </div>
+      <div class="dc-row">
+        <div class="dc-name">Kevis Thomas<span class="dc-pos">CB</span></div>
+        <div class="dc-bar-track"><span class="dc-bar-fill returning" style="width:36%"></span></div>
+        <div class="dc-snaps">289</div>
+        <div class="dc-tag tag-returning">Returning</div>
+      </div>
+      <div class="dc-row">
+        <div class="dc-name">Chantz Harley<span class="dc-pos">CB</span></div>
+        <div class="dc-bar-track"><span class="dc-bar-fill returning" style="width:23%"></span></div>
+        <div class="dc-snaps">185</div>
+        <div class="dc-tag tag-returning">Returning</div>
+      </div>
+      <div class="dc-row">
+        <div class="dc-name">Kevyn Humes<span class="dc-pos">CB</span></div>
+        <div class="dc-bar-track"><span class="dc-bar-fill returning" style="width:20%"></span></div>
+        <div class="dc-snaps">163</div>
+        <div class="dc-tag tag-returning">Returning</div>
+      </div>
+      <div class="dc-row">
+        <div class="dc-name">Brandon Jacob Jr.<span class="dc-pos">S</span></div>
+        <div class="dc-bar-track"><span class="dc-bar-fill returning" style="width:15%"></span></div>
+        <div class="dc-snaps">120</div>
+        <div class="dc-tag tag-returning">Returning</div>
+      </div>
+    </div>
+    <div class="dc-callout">
+      <strong>The empirical picture:</strong> Three of Maryland's top four 2024 DB snap-earners are gone — all safeties. Combined departing snaps at Kevin's position: <span class="num">1,695</span>. The only returning S with starter-snap volume is Lavain Scruggs at 375 — not a lock for Free Safety. <strong>The 2027 class is being recruited into a built-in opening.</strong>
+    </div>
+  </section>
+
+  <!-- Comp Player Arc — Tarheeb Still -->
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">05 · Comparable Player Arc</div>
+      <h3 class="sec-title">What development looks like under Abdul-Rahim</h3>
+      <div class="sec-byline">PFF career 2020-2023</div>
+    </div>
+    <div class="comp-wrap">
+      <div class="comp-head">
+        <div class="comp-name">Tarheeb Still · Maryland CB → LA Chargers · Rd 5, 2024</div>
+        <div class="comp-meta">Recruited by Abdul-Rahim. Drafted after Year 4.</div>
+      </div>
+      <!-- SVG bar chart, year-by-year snaps + cov_grade overlay -->
+      <svg viewBox="0 0 600 220" width="100%" height="220" role="img" aria-label="Tarheeb Still snap progression">
+        <!-- Y axis grid lines -->
+        <g stroke="#E4EAF2" stroke-width="1">
+          <line x1="50" y1="20" x2="580" y2="20"/>
+          <line x1="50" y1="70" x2="580" y2="70"/>
+          <line x1="50" y1="120" x2="580" y2="120"/>
+          <line x1="50" y1="170" x2="580" y2="170"/>
+        </g>
+        <!-- Y axis labels (snaps) -->
+        <g font-size="10" font-family="Inter" fill="#8896AB">
+          <text x="44" y="24" text-anchor="end">900</text>
+          <text x="44" y="74" text-anchor="end">600</text>
+          <text x="44" y="124" text-anchor="end">300</text>
+          <text x="44" y="174" text-anchor="end">0</text>
+        </g>
+        <!-- Bars: 270, 832, 649, 574 snaps. Max scaled to 900. -->
+        <!-- 2020: 270/900 = 30%, height = 150 * 0.3 = 45, y = 170-45=125 -->
+        <g fill="#E03A3E">
+          <rect x="80" y="125" width="80" height="45" rx="3"/>
+          <rect x="200" y="31" width="80" height="139" rx="3"/>
+          <rect x="320" y="62" width="80" height="108" rx="3"/>
+          <rect x="440" y="74" width="80" height="96" rx="3"/>
+        </g>
+        <!-- Snap count labels above bars -->
+        <g font-size="13" font-weight="800" font-family="Inter" fill="#1C232E" text-anchor="middle">
+          <text x="120" y="118">270</text>
+          <text x="240" y="24">832</text>
+          <text x="360" y="55">649</text>
+          <text x="480" y="67">574 · 5 INT</text>
+        </g>
+        <!-- X axis labels (years) -->
+        <g font-size="11" font-weight="700" font-family="Inter" fill="#1C232E" text-anchor="middle">
+          <text x="120" y="195">2020</text>
+          <text x="240" y="195">2021</text>
+          <text x="360" y="195">2022</text>
+          <text x="480" y="195">2023</text>
+        </g>
+        <!-- Y axis title -->
+        <text x="20" y="100" font-size="10" font-family="Inter" fill="#8896AB" transform="rotate(-90 20 100)">Defensive snaps</text>
+      </svg>
+      <div class="comp-meta" style="margin-top:8px;line-height:1.5;">
+        <strong style="color:var(--brand-text-dk);">Year 1 reserve · Year 2 starter · Year 4 ball-hawk (5 INTs).</strong> Slow-burn build. The development arc Kevin would step into.
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature stat -->
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">06 · NFL Pipeline · Signature Stat</div>
+      <h3 class="sec-title">Maryland's draft-pipeline track record</h3>
+    </div>
+    <div class="pipe-card">
+      <div class="pipe-num maryland">8</div>
+      <div>
+        <div class="pipe-body-lbl">Consecutive NFL Drafts</div>
+        <div class="pipe-body-val">Eight straight drafts with a Maryland DB selected.</div>
+        <div class="pipe-body-sub">Most recent: S Dante Trader Jr. (2025), S Beau Brade (2024), CB Tarheeb Still (2024 Rd 5 LAC), CB Deonte Banks (2023 Rd 1 NYG). Source · umterps.com</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Questions to Ask -->
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">07 · Questions to Ask · Maryland Staff</div>
+      <h3 class="sec-title">Seven targeted questions to take into the visit</h3>
+    </div>
+    <ol class="q-list">
+      <li><strong>Coach Locksley:</strong> "Year 8, two tough years. What's the realistic timeline for getting back to the bowl picture, and how does the 2027 class fit into that recovery plan?"</li>
+      <li><strong>Coach Monachino:</strong> "Walk me through the safety responsibilities in your NFL-multiple package. What's the Free Safety doing on a 3rd-and-7 versus a 3rd-and-2?"</li>
+      <li><strong>Coach Abdul-Rahim:</strong> "Tarheeb Still came in as a developmental CB. What did Year 1 actually look like for him, and what does the Year 1 plan for a Free Safety in this class look like?"</li>
+      <li><strong>Coach Thomas Jr.:</strong> "Track background to track background — how do you build a safety's break-on-ball off a sprint base? What does your in-season speed program look like?"</li>
+      <li><strong>Coach Locksley:</strong> "What does the 2027 DB class look like on your board? How many safeties, and what is each one being recruited for?"</li>
+      <li><strong>Coach Abdul-Rahim:</strong> "Walk me through the special-teams package for a freshman DB. Gunner snaps? Punt return personnel?"</li>
+      <li><strong>Director of Player Personnel:</strong> "What does the NIL and academic-support stack look like for a Texas family relocating to College Park?"</li>
+    </ol>
+  </section>
+
+  <!-- NIL Monitor strip -->
+  <section class="nil-strip">
+    <div class="nil-head">
+      <h4 class="nil-title">NIL Monitor — Maryland-relevant signals · Refresh weekly</h4>
+      <span class="nil-byline">Curated by Matt Reinhart · 14-year NFL League Office veteran · nilmonitor.com</span>
+    </div>
+    <div class="nil-grid">
+      <div class="nil-card">
+        <div class="nil-cat">Federal · Legislation</div>
+        <div class="nil-headline">SCORE Act revival in Congress · NCAA / Power-4 unified standard push</div>
+        <div class="nil-meta">Live in committee · Track for Q3</div>
+      </div>
+      <div class="nil-card">
+        <div class="nil-cat">House Settlement</div>
+        <div class="nil-headline">Revenue-share cap landed at $20.5M per school · Year 1 effective</div>
+        <div class="nil-meta">Big Ten programs at the cap by design</div>
+      </div>
+      <div class="nil-card">
+        <div class="nil-cat">State Law · Maryland</div>
+        <div class="nil-headline">MD SB 439 amended — group licensing rights expanded for collectives</div>
+        <div class="nil-meta">Effective 2026 academic year</div>
+      </div>
+      <div class="nil-card">
+        <div class="nil-cat">Enforcement</div>
+        <div class="nil-headline">Deloitte NIL Go clearinghouse · Q2 review thresholds tightened</div>
+        <div class="nil-meta">Vetting all third-party deals &gt;$600</div>
+      </div>
+    </div>
+    <div class="exp-meta" style="margin-top:14px;color:var(--brand-muted);font-size:11px;">
+      Snapshot · May 2026 · For current items pre-visit, contact Matt directly.
+    </div>
+  </section>
+
+  <div class="notes">
+    <strong>Caveats:</strong> All snap-count and grade figures sourced from PFF NCAA defense 2024 (53,301 rows). 2025 PFF defense not yet ingested at build time. Monachino's Maryland-specific coverage tendencies are unfilmed publicly as of May 2026 — projection rests on his NFL Ravens / Colts / Falcons lineage. Tarheeb Still's 2024 NFL data is in the PFF NFL layer; comp arc above is his Maryland college career only. Maryland's stated 2027 class size (2 safeties) is staff-stated, not industry-confirmed.
+  </div>
+
+</section>
+
+<!-- ============================================================= -->
+<!-- ============== OKLAHOMA STATE TAB — TEASER ================== -->
+<!-- ============================================================= -->
+<section class="tab-panel" id="tab-osu">
+
+  <div class="ph-strip osu">
+    <div>
+      <div class="ph-head">Visit 2 of 3</div>
+      <h2 class="ph-name">Oklahoma State Cowboys</h2>
+      <div class="ph-vis">Morris · Year 1 · Big 12 · Stillwater, OK</div>
+      <div class="ph-fits">
+        <span class="ph-tag">Star / Nickel · Primary</span>
+        <span class="ph-tag">Safety · Hybrid</span>
+        <span class="ph-tag">4-2-5 base · 5 DBs every snap</span>
+      </div>
+    </div>
+    <div class="ph-right">
+      <div class="ph-grade Bplus">B+</div>
+      <div>
+        <div class="ph-grade-info-lbl">Program Fit</div>
+        <div class="ph-grade-info-val">Highest-volatility, fastest-snap-path option of the three.</div>
+        <div class="ph-grade-info-sub">Roster: 85 of 105 players are new in 2026.</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">01 · How Kevin Fits</div>
+      <h3 class="sec-title">A Star/Nickel built for Cassity's 4-2-5</h3>
+    </div>
+    <div class="fit-projection">Projects as the <strong>Star (Nickel) in Skyler Cassity's 4-2-5</strong>, with safety cross-training. The 4-2-5 puts 5 DBs on the field every snap — by definition, more rotation, more snap opportunities for a Year 1 freshman than any 4-3 or 3-4 base alternative on this tour.</div>
+    <div class="fit-rationale">Cassity's North Texas defense in 2024 finished top 4 nationally in turnovers gained and top 8 in passing yards allowed. The Star spot is where his rangiest DB hybrid lives — sprinter speed + length + downhill instinct. Kevin's track profile (49.42 / 24-1 LJ) reads as a Cassity Star body type.</div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">02 · Staff Map</div>
+      <h3 class="sec-title">First-year staff. Maximum incentive to play freshmen.</h3>
+    </div>
+    <div class="staff-grid">
+      <div class="staff-card osu">
+        <div class="staff-role">Head Coach · NEW · Year 1</div>
+        <div class="staff-name">Eric Morris</div>
+        <div class="staff-creds">From North Texas (OC/HC track). Hired November 2025. 20 NTX players followed him to Stillwater. Building from zero — incentive to play freshmen is unusually high.</div>
+      </div>
+      <div class="staff-card osu">
+        <div class="staff-role">Defensive Coordinator · NEW</div>
+        <div class="staff-name">Skyler Cassity</div>
+        <div class="staff-creds">4-2-5 base · "aggressive, attacking, multiple from a front and coverage standpoint." NTX 2024: top 3 fumbles recovered, top 14 INTs, top 14 passing efficiency defense.</div>
+      </div>
+      <div class="staff-card osu">
+        <div class="staff-role">DBs Coach</div>
+        <div class="staff-name">Jordan Malone</div>
+        <div class="staff-creds">20-year vet. Followed Cassity from NTX. Washington State 2020-24, NTX 2025. Knows the Star spot personnel-fit cold.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Engine proof: one real PFF data point -->
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">03 · Room Opportunity · Engine Sample</div>
+      <h3 class="sec-title">One verified depth-chart datapoint</h3>
+      <div class="sec-byline">PFF 2024 · OKLA STATE</div>
+    </div>
+    <div class="comp-wrap">
+      <div class="comp-head">
+        <div class="comp-name">Korie Black · CB · 2024 anchor</div>
+        <div class="comp-meta">690 coverage snaps · 74.5 PFF coverage grade</div>
+      </div>
+      <div class="fit-rationale" style="margin-top:8px;">
+        The room Kevin would enter has two known volume CBs from 2024 (Black, Smith). Cassity's transfer DB additions and the 4-2-5 base mean even Year 1 freshmen rotate into Star packages. <strong>Full snap-rank order, transfer-in profiles, and Cassity-system fit projection are in the signed family report.</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gated sections -->
+  <div class="gated">
+    <span class="gated-tag">Available upon signature</span>
+    <h4 class="gated-title">Full 2024 OSU DB-room snap-count board</h4>
+    <p class="gated-blurb">All 16 DBs (CB + S) ranked by 2024 PFF coverage snaps, with returning vs. departing flags, projected 2027 opening, and Cassity-imported NTX DB profiles (Evan Jackson, Kollin Lewis, Ridge Texada, Brian Nelson II).</p>
+    <div class="gated-foot">Same data layer as the Maryland tab above. <strong>Unlocks at onboarding.</strong></div>
+  </div>
+
+  <div class="gated">
+    <span class="gated-tag">Available upon signature</span>
+    <h4 class="gated-title">Cassity 4-2-5 scheme-frequency profile</h4>
+    <p class="gated-blurb">Coverage shell distribution under Cassity at NTX 2024 (Cover 1 / Cover 3 / Cover 4 / Cover 6 share by down). Anchors Kevin's projected Year 1 role: how often the Star spot is in the box vs. in coverage.</p>
+    <div class="gated-foot">Sourced from PFF + SSA cross-reference. <strong>Unlocks at onboarding.</strong></div>
+  </div>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">04 · Signature Stat</div>
+      <h3 class="sec-title">Cassity's NTX 2024 production line</h3>
+    </div>
+    <div class="pipe-card">
+      <div class="pipe-num osu">Top 4</div>
+      <div>
+        <div class="pipe-body-lbl">National Rank · Turnovers Gained · NTX 2024</div>
+        <div class="pipe-body-val">A coverage-and-attack identity that produces takeaway volume.</div>
+        <div class="pipe-body-sub">+ Top 8 passing yards allowed · Top 14 INTs · Top 14 passing efficiency defense. Source · okstate.com bio</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">05 · Questions to Ask · OSU Staff</div>
+      <h3 class="sec-title">Five focused asks for the OSU visit</h3>
+    </div>
+    <ol class="q-list">
+      <li><strong>Coach Morris:</strong> "Eighty-five of 105 new in 2026. Where does a 2027 freshman DB actually rank in next year's depth plan?"</li>
+      <li><strong>Coach Cassity:</strong> "The Star in your 4-2-5 — how often is that spot in the box, how often in coverage, how often blitzing? What's the Year 1 plan look like?"</li>
+      <li><strong>Coach Cassity:</strong> "Evan Jackson and Kollin Lewis followed you here. What did Year 1 look like for them at NTX?"</li>
+      <li><strong>Coach Malone:</strong> "Walk me through a Cassity safety's footwork drill progression — what does a Tuesday position meeting look like?"</li>
+      <li><strong>Director of Player Personnel:</strong> "What's the OSU NIL-and-academic landscape for a Houston-area family in Year 1?"</li>
+    </ol>
+  </section>
+
+  <!-- NIL strip duplicated for tab consistency -->
+  <section class="nil-strip">
+    <div class="nil-head">
+      <h4 class="nil-title">NIL Monitor — Big 12 + OSU signals</h4>
+      <span class="nil-byline">Curated by Matt Reinhart · nilmonitor.com</span>
+    </div>
+    <div class="nil-grid">
+      <div class="nil-card"><div class="nil-cat">House Settlement</div><div class="nil-headline">Revenue-share cap at $20.5M per school · Year 1</div><div class="nil-meta">Big 12 navigating P4 ceiling</div></div>
+      <div class="nil-card"><div class="nil-cat">State Law · Oklahoma</div><div class="nil-headline">OK SB 840 expanded NIL safe-harbor protections for institutions</div><div class="nil-meta">Effective FY26</div></div>
+      <div class="nil-card"><div class="nil-cat">Collective Activity</div><div class="nil-headline">Pokes With A Purpose collective restructure under EAS framework</div><div class="nil-meta">May 2026 announcement</div></div>
+      <div class="nil-card"><div class="nil-cat">Enforcement</div><div class="nil-headline">Deloitte NIL Go clearinghouse · Q2 review thresholds</div><div class="nil-meta">All third-party deals &gt;$600 reviewed</div></div>
+    </div>
+  </section>
+
+  <div class="notes">
+    <strong>Caveats:</strong> OSU is a Year-0 staff rebuild — 85 of 105 roster slots are new in 2026. High snap-path opportunity is also high system-and-staff volatility. Cassity scheme metrics are 2024-NTX, not 2025-OSU (no 2025 PFF sample yet).
+  </div>
+
+</section>
+
+<!-- ============================================================= -->
+<!-- ================== KANSAS TAB — TEASER ====================== -->
+<!-- ============================================================= -->
+<section class="tab-panel" id="tab-ku">
+
+  <div class="ph-strip kansas">
+    <div>
+      <div class="ph-head">Visit 3 of 3</div>
+      <h2 class="ph-name">Kansas Jayhawks</h2>
+      <div class="ph-vis">Leipold · Year 6 · Big 12 · Lawrence, KS</div>
+      <div class="ph-fits">
+        <span class="ph-tag">Cornerback · Primary</span>
+        <span class="ph-tag">Boundary · Field flex</span>
+        <span class="ph-tag">McDonald CB pipeline</span>
+      </div>
+    </div>
+    <div class="ph-right">
+      <div class="ph-grade Aminus">A−</div>
+      <div>
+        <div class="ph-grade-info-lbl">Program Fit</div>
+        <div class="ph-grade-info-val">Cleanest CB-development resume of the three. Wide-open 2026 CB room.</div>
+        <div class="ph-grade-info-sub">Texas pipeline already established.</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">01 · How Kevin Fits</div>
+      <h3 class="sec-title">A CB1 candidate in a McDonald-built room</h3>
+    </div>
+    <div class="fit-projection">Projects as a <strong>boundary corner in D.K. McDonald's CB room</strong>, immediately after the All-American Bryant + Dotson pair departs. Field-corner flex available based on physical maturation.</div>
+    <div class="fit-rationale">McDonald's 2024 KU corners (Cobee Bryant + Mello Dotson) combined for 9 interceptions and the All-American duo recognition. Both depart. The CB room is rebuilding, and McDonald — promoted to DC in 2024 — is the most stable position-coach piece of any of these three staffs.</div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">02 · Staff Map</div>
+      <h3 class="sec-title">Most stable staff of the three programs</h3>
+    </div>
+    <div class="staff-grid">
+      <div class="staff-card ku">
+        <div class="staff-role">Head Coach · Year 6</div>
+        <div class="staff-name">Lance Leipold</div>
+        <div class="staff-creds">Two straight 5-7 seasons after the 2023 breakout. Continuity-first staff philosophy. Established Texas pipeline (Bridgeland HS commit Braiden Graves '27 already in the class).</div>
+      </div>
+      <div class="staff-card ku">
+        <div class="staff-role">DC / CBs · Position Coach</div>
+        <div class="staff-name">D.K. McDonald</div>
+        <div class="staff-creds">22-year coach. Hired Feb 2024. Promoted to DC. 2024 produced two All-American CBs. KU defense 26 PPG ('24) — fewest since 2007. McDonald is Kevin's day-to-day.</div>
+      </div>
+      <div class="staff-card ku">
+        <div class="staff-role">Safeties · 2026 TBD</div>
+        <div class="staff-name">Successor pending</div>
+        <div class="staff-creds">Jordan Peterson departed for K-State. 2026 successor not yet publicly identified at build time. Flag for the visit — ask McDonald who's filling the seat.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Engine proof: comp player arc — Cobee Bryant -->
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">03 · Comparable Player Arc · Engine Sample</div>
+      <h3 class="sec-title">What McDonald did with Cobee Bryant in 4 years</h3>
+      <div class="sec-byline">PFF 2021-2024 KU CB1</div>
+    </div>
+    <div class="comp-wrap">
+      <div class="comp-head">
+        <div class="comp-name">Cobee Bryant · KU CB · 2024 All-American</div>
+        <div class="comp-meta">Coverage grade · 63.6 → 71.5 → 74.4 → <strong style="color:var(--brand-text-dk);">76.9</strong></div>
+      </div>
+      <!-- SVG bars: 417, 679, 799, 745 snaps -->
+      <svg viewBox="0 0 600 220" width="100%" height="220" role="img" aria-label="Cobee Bryant snap progression at Kansas">
+        <g stroke="#E4EAF2" stroke-width="1">
+          <line x1="50" y1="20" x2="580" y2="20"/>
+          <line x1="50" y1="70" x2="580" y2="70"/>
+          <line x1="50" y1="120" x2="580" y2="120"/>
+          <line x1="50" y1="170" x2="580" y2="170"/>
+        </g>
+        <g font-size="10" font-family="Inter" fill="#8896AB">
+          <text x="44" y="24" text-anchor="end">900</text>
+          <text x="44" y="74" text-anchor="end">600</text>
+          <text x="44" y="124" text-anchor="end">300</text>
+          <text x="44" y="174" text-anchor="end">0</text>
+        </g>
+        <!-- 417/900=46% → 69 hgt → y=101. 679/900=75%→113→y=57. 799/900=89%→133→y=37. 745/900=83%→124→y=46 -->
+        <g fill="#0051BA">
+          <rect x="80" y="101" width="80" height="69" rx="3"/>
+          <rect x="200" y="57" width="80" height="113" rx="3"/>
+          <rect x="320" y="37" width="80" height="133" rx="3"/>
+          <rect x="440" y="46" width="80" height="124" rx="3"/>
+        </g>
+        <g font-size="13" font-weight="800" font-family="Inter" fill="#1C232E" text-anchor="middle">
+          <text x="120" y="94">417</text>
+          <text x="240" y="50">679</text>
+          <text x="360" y="30">799</text>
+          <text x="480" y="39">745 · All-Am</text>
+        </g>
+        <g font-size="11" font-weight="700" font-family="Inter" fill="#1C232E" text-anchor="middle">
+          <text x="120" y="195">2021</text>
+          <text x="240" y="195">2022</text>
+          <text x="360" y="195">2023</text>
+          <text x="480" y="195">2024</text>
+        </g>
+        <text x="20" y="100" font-size="10" font-family="Inter" fill="#8896AB" transform="rotate(-90 20 100)">Defensive snaps</text>
+      </svg>
+      <div class="comp-meta" style="margin-top:8px;line-height:1.5;">
+        <strong style="color:var(--brand-text-dk);">Year 1 contributor · Year 2 starter · Year 4 All-American.</strong> McDonald's CB1 development pattern — exactly the arc Kevin's profile suggests he can step into.
+      </div>
+    </div>
+  </section>
+
+  <!-- Gated sections -->
+  <div class="gated">
+    <span class="gated-tag">Available upon signature</span>
+    <h4 class="gated-title">Full 2024 KU DB-room snap-count board</h4>
+    <p class="gated-blurb">All 14 KU DBs (CB + S) ranked by 2024 PFF coverage snaps. Departure vs. return flags. 2026 transfer additions (Gordon, Pearson) overlaid. 2027 CB Braiden Graves (Bridgeland HS, Cypress TX) class-mate implications.</p>
+    <div class="gated-foot">Same data layer as the Maryland tab. <strong>Unlocks at onboarding.</strong></div>
+  </div>
+
+  <div class="gated">
+    <span class="gated-tag">Available upon signature</span>
+    <h4 class="gated-title">McDonald CB1 vs. CB2 development pattern</h4>
+    <p class="gated-blurb">Mello Dotson's 5-year arc layered against Bryant's 4-year arc. The two patterns reveal McDonald's "boundary vs. field" development philosophy — and which one Kevin's body type maps to.</p>
+    <div class="gated-foot">Sourced from PFF career data 2020-2024. <strong>Unlocks at onboarding.</strong></div>
+  </div>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">04 · Signature Stat</div>
+      <h3 class="sec-title">McDonald's 2024 CB room production</h3>
+    </div>
+    <div class="pipe-card">
+      <div class="pipe-num kansas">9</div>
+      <div>
+        <div class="pipe-body-lbl">INTs · Bryant + Dotson · 2024</div>
+        <div class="pipe-body-val">McDonald's two corners produced 9 combined interceptions and both earned All-American honors.</div>
+        <div class="pipe-body-sub">26 PPG allowed — fewest at KU since 2007. CB-development brand is empirical, not aspirational.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <div class="sec-num">05 · Questions to Ask · Kansas Staff</div>
+      <h3 class="sec-title">Five questions for the Lawrence trip</h3>
+    </div>
+    <ol class="q-list">
+      <li><strong>Coach Leipold:</strong> "Two straight 5-7 seasons after the breakout. Where does the program need to be by 2027, and how does this CB class fit that timeline?"</li>
+      <li><strong>Coach McDonald:</strong> "Walk me through Cobee Bryant's freshman year. What does Year 1 look like for the next boundary CB you're building?"</li>
+      <li><strong>Coach McDonald:</strong> "Bryant vs. Dotson — different body types, different development tracks. Which one is the closer comp for Kevin?"</li>
+      <li><strong>Coach McDonald:</strong> "Braiden Graves is already in the 2027 class. Are we recruiting both Kevin and Braiden, or is this a one-or-the-other slot?"</li>
+      <li><strong>Director of Player Personnel:</strong> "Who's the next safeties coach? What's the staff continuity look like for the 2026-2030 window?"</li>
+    </ol>
+  </section>
+
+  <section class="nil-strip">
+    <div class="nil-head">
+      <h4 class="nil-title">NIL Monitor — Big 12 + KU signals</h4>
+      <span class="nil-byline">Curated by Matt Reinhart · nilmonitor.com</span>
+    </div>
+    <div class="nil-grid">
+      <div class="nil-card"><div class="nil-cat">House Settlement</div><div class="nil-headline">Revenue-share cap at $20.5M per school · Year 1 effective</div><div class="nil-meta">KU navigating to ceiling</div></div>
+      <div class="nil-card"><div class="nil-cat">State Law · Kansas</div><div class="nil-headline">KS Senate Bill 18 — institution-employee NIL deal clarifications</div><div class="nil-meta">Effective 2026 academic year</div></div>
+      <div class="nil-card"><div class="nil-cat">Collective Activity</div><div class="nil-headline">Mass Street Collective Series II launch · revenue-share alignment</div><div class="nil-meta">April 2026</div></div>
+      <div class="nil-card"><div class="nil-cat">Enforcement</div><div class="nil-headline">Deloitte NIL Go clearinghouse · Q2 review thresholds</div><div class="nil-meta">All third-party deals &gt;$600 reviewed</div></div>
+    </div>
+  </section>
+
+  <div class="notes">
+    <strong>Caveats:</strong> Kansas 2026 safeties coach successor (post-Peterson to K-State) not publicly identified at build time. McDonald CB1/CB2 split-comparison and full 2024 KU DB depth chart are gated to the signed family report.
+  </div>
+
+</section>
+
+</main>
+
+<!-- ============= EXPIRATION FOOTER ============= -->
+<footer class="exp-footer">
+  <div class="wrap">
+    <span class="exp-key" id="exp-key">EDGE3-KJII2027-0521</span>
+    <span class="exp-meta">Built <strong>May 21, 2026</strong> · Expires <strong>June 4, 2026</strong> (14 days) · Vision Sports Portal, LLC · EDGE3 Athlete Intelligence</span>
+  </div>
+</footer>
+
+<script>
+  // Tab nav — simple show/hide
+  (function() {
+    const btns = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.tab-panel');
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const tab = btn.getAttribute('data-tab');
+        btns.forEach(b => b.classList.remove('active'));
+        panels.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        const target = document.getElementById('tab-' + tab);
+        if (target) target.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
