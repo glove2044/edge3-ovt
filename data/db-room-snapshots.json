@@ -1,897 +1,1580 @@
 {
-  "source": "PFF NCAA defense 2014-2025 (latest pull from edge3-model repo)",
-  "working_year": 2024,
-  "db_rooms_2024": {
-    "maryland": [
-      {
-        "name": "Dante Trader Jr.",
-        "pos": "S",
-        "snaps": 578,
-        "cov_grade": 59.5,
-        "ints": 1,
-        "pbu": 4,
-        "tackles": 49,
-        "missed_tackle_pct": 4.8,
-        "snaps_box": 281,
-        "snaps_corner": 8,
-        "snaps_slot": 72,
-        "snaps_fs": 209
-      },
-      {
-        "name": "Jalen Huskey",
-        "pos": "S",
-        "snaps": 570,
-        "cov_grade": 68.1,
-        "ints": 3,
-        "pbu": 0,
-        "tackles": 39,
-        "missed_tackle_pct": 13.2,
-        "snaps_box": 211,
-        "snaps_corner": 149,
-        "snaps_slot": 71,
-        "snaps_fs": 134
-      },
-      {
-        "name": "Glendon Miller",
-        "pos": "S",
-        "snaps": 547,
-        "cov_grade": 75.3,
-        "ints": 3,
-        "pbu": 3,
-        "tackles": 36,
-        "missed_tackle_pct": 14.8,
-        "snaps_box": 92,
-        "snaps_corner": 8,
-        "snaps_slot": 332,
-        "snaps_fs": 89
-      },
-      {
-        "name": "Perry Fisher",
-        "pos": "CB",
-        "snaps": 501,
-        "cov_grade": 56.1,
-        "ints": 0,
-        "pbu": 1,
-        "tackles": 27,
-        "missed_tackle_pct": 9.1,
-        "snaps_box": 27,
-        "snaps_corner": 453,
-        "snaps_slot": 16,
-        "snaps_fs": 2
-      },
-      {
-        "name": "Lavain Scruggs",
-        "pos": "S",
-        "snaps": 375,
-        "cov_grade": 59.4,
-        "ints": 1,
-        "pbu": 3,
-        "tackles": 33,
-        "missed_tackle_pct": 12.2,
-        "snaps_box": 147,
-        "snaps_corner": 5,
-        "snaps_slot": 41,
-        "snaps_fs": 181
-      },
-      {
-        "name": "La'khi Roland",
-        "pos": "CB",
-        "snaps": 291,
-        "cov_grade": 61.2,
-        "ints": 0,
-        "pbu": 1,
-        "tackles": 9,
-        "missed_tackle_pct": 21.4,
-        "snaps_box": 25,
-        "snaps_corner": 251,
-        "snaps_slot": 15,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Kevis Thomas",
-        "pos": "CB",
-        "snaps": 289,
-        "cov_grade": 40.1,
-        "ints": 0,
-        "pbu": 2,
-        "tackles": 16,
-        "missed_tackle_pct": 18.5,
-        "snaps_box": 14,
-        "snaps_corner": 243,
-        "snaps_slot": 25,
-        "snaps_fs": 2
-      },
-      {
-        "name": "Chantz Harley",
-        "pos": "CB",
-        "snaps": 185,
-        "cov_grade": 66.0,
-        "ints": 0,
-        "pbu": 1,
-        "tackles": 10,
-        "missed_tackle_pct": 23.5,
-        "snaps_box": 8,
-        "snaps_corner": 168,
-        "snaps_slot": 9,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Kevyn Humes",
-        "pos": "CB",
-        "snaps": 163,
-        "cov_grade": 56.5,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 11,
-        "missed_tackle_pct": 7.7,
-        "snaps_box": 8,
-        "snaps_corner": 151,
-        "snaps_slot": 4,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Judah Jenkins",
-        "pos": "CB",
-        "snaps": 145,
-        "cov_grade": 47.4,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 7,
-        "missed_tackle_pct": 35.3,
-        "snaps_box": 14,
-        "snaps_corner": 1,
-        "snaps_slot": 117,
-        "snaps_fs": 2
-      },
-      {
-        "name": "Brandon Jacob Jr.",
-        "pos": "S",
-        "snaps": 120,
-        "cov_grade": 51.6,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 5,
-        "missed_tackle_pct": 18.2,
-        "snaps_box": 37,
-        "snaps_corner": 0,
-        "snaps_slot": 21,
-        "snaps_fs": 62
-      },
-      {
-        "name": "Lionell Whitaker",
-        "pos": "CB",
-        "snaps": 90,
-        "cov_grade": 54.3,
-        "ints": 0,
-        "pbu": 1,
-        "tackles": 6,
-        "missed_tackle_pct": 0.0,
-        "snaps_box": 5,
-        "snaps_corner": 0,
-        "snaps_slot": 81,
-        "snaps_fs": 2
-      },
-      {
-        "name": "Braydon Lee",
-        "pos": "CB",
-        "snaps": 61,
-        "cov_grade": 56.6,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 2,
-        "missed_tackle_pct": 0.0,
-        "snaps_box": 1,
-        "snaps_corner": 60,
-        "snaps_slot": 0,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Rex Fleming",
-        "pos": "S",
-        "snaps": 36,
-        "cov_grade": 72.1,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 5,
-        "missed_tackle_pct": 0.0,
-        "snaps_box": 19,
-        "snaps_corner": 1,
-        "snaps_slot": 2,
-        "snaps_fs": 14
-      },
-      {
-        "name": "Jonathan Akins",
-        "pos": "CB",
-        "snaps": 21,
-        "cov_grade": 57.6,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 0,
-        "missed_tackle_pct": null,
-        "snaps_box": 0,
-        "snaps_corner": 20,
-        "snaps_slot": 1,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Shamar McIntosh",
-        "pos": "S",
-        "snaps": 11,
-        "cov_grade": 60.9,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 1,
-        "missed_tackle_pct": 50.0,
-        "snaps_box": 4,
-        "snaps_corner": 0,
-        "snaps_slot": 0,
-        "snaps_fs": 7
-      },
-      {
-        "name": "Alex Moore",
-        "pos": "S",
-        "snaps": 2,
-        "cov_grade": null,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 0,
-        "missed_tackle_pct": null,
-        "snaps_box": 1,
-        "snaps_corner": 0,
-        "snaps_slot": 1,
-        "snaps_fs": 0
-      }
-    ],
-    "oklahoma_state": [
-      {
-        "name": "Korie Black",
-        "pos": "CB",
-        "snaps": 690,
-        "cov_grade": 74.5,
-        "ints": 3,
-        "pbu": 9,
-        "tackles": 31,
-        "missed_tackle_pct": 10.3,
-        "snaps_box": 24,
-        "snaps_corner": 600,
-        "snaps_slot": 44,
-        "snaps_fs": 7
-      },
-      {
-        "name": "Dylan Smith",
-        "pos": "S",
-        "snaps": 592,
-        "cov_grade": 59.0,
-        "ints": 0,
-        "pbu": 1,
-        "tackles": 44,
-        "missed_tackle_pct": 23.8,
-        "snaps_box": 265,
-        "snaps_corner": 3,
-        "snaps_slot": 134,
-        "snaps_fs": 186
-      },
-      {
-        "name": "Trey Rucker",
-        "pos": "S",
-        "snaps": 585,
-        "cov_grade": 54.3,
-        "ints": 2,
-        "pbu": 0,
-        "tackles": 71,
-        "missed_tackle_pct": 13.3,
-        "snaps_box": 290,
-        "snaps_corner": 8,
-        "snaps_slot": 83,
-        "snaps_fs": 182
-      },
-      {
-        "name": "Cam Smith",
-        "pos": "CB",
-        "snaps": 554,
-        "cov_grade": 60.5,
-        "ints": 1,
-        "pbu": 7,
-        "tackles": 36,
-        "missed_tackle_pct": 18.8,
-        "snaps_box": 22,
-        "snaps_corner": 490,
-        "snaps_slot": 25,
-        "snaps_fs": 5
-      },
-      {
-        "name": "Kobe Hylton",
-        "pos": "CB",
-        "snaps": 519,
-        "cov_grade": 59.2,
-        "ints": 1,
-        "pbu": 2,
-        "tackles": 36,
-        "missed_tackle_pct": 6.4,
-        "snaps_box": 85,
-        "snaps_corner": 13,
-        "snaps_slot": 378,
-        "snaps_fs": 31
-      },
-      {
-        "name": "Kale Smith",
-        "pos": "CB",
-        "snaps": 394,
-        "cov_grade": 47.9,
-        "ints": 1,
-        "pbu": 4,
-        "tackles": 22,
-        "missed_tackle_pct": 18.2,
-        "snaps_box": 23,
-        "snaps_corner": 335,
-        "snaps_slot": 28,
-        "snaps_fs": 3
-      },
-      {
-        "name": "Parker Robertson",
-        "pos": "S",
-        "snaps": 340,
-        "cov_grade": 56.1,
-        "ints": 2,
-        "pbu": 1,
-        "tackles": 42,
-        "missed_tackle_pct": 20.3,
-        "snaps_box": 178,
-        "snaps_corner": 4,
-        "snaps_slot": 69,
-        "snaps_fs": 80
-      },
-      {
-        "name": "Lyrik Rawls",
-        "pos": "S",
-        "snaps": 220,
-        "cov_grade": 75.0,
-        "ints": 1,
-        "pbu": 3,
-        "tackles": 17,
-        "missed_tackle_pct": 16.7,
-        "snaps_box": 106,
-        "snaps_corner": 7,
-        "snaps_slot": 28,
-        "snaps_fs": 78
-      },
-      {
-        "name": "Cameron Epps",
-        "pos": "CB",
-        "snaps": 165,
-        "cov_grade": 56.4,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 9,
-        "missed_tackle_pct": 21.4,
-        "snaps_box": 26,
-        "snaps_corner": 7,
-        "snaps_slot": 105,
-        "snaps_fs": 25
-      },
-      {
-        "name": "David Kabongo",
-        "pos": "S",
-        "snaps": 95,
-        "cov_grade": 65.3,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 16,
-        "missed_tackle_pct": 9.5,
-        "snaps_box": 49,
-        "snaps_corner": 0,
-        "snaps_slot": 26,
-        "snaps_fs": 20
-      },
-      {
-        "name": "Kenneth Harris",
-        "pos": "CB",
-        "snaps": 89,
-        "cov_grade": 75.2,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 8,
-        "missed_tackle_pct": 11.1,
-        "snaps_box": 2,
-        "snaps_corner": 81,
-        "snaps_slot": 5,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Landyn Cleveland",
-        "pos": "CB",
-        "snaps": 53,
-        "cov_grade": 36.9,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 3,
-        "missed_tackle_pct": 42.9,
-        "snaps_box": 7,
-        "snaps_corner": 1,
-        "snaps_slot": 44,
-        "snaps_fs": 1
-      },
-      {
-        "name": "Raymond Gay II",
-        "pos": "CB",
-        "snaps": 42,
-        "cov_grade": 67.5,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 4,
-        "missed_tackle_pct": 0.0,
-        "snaps_box": 6,
-        "snaps_corner": 30,
-        "snaps_slot": 4,
-        "snaps_fs": 0
-      },
-      {
-        "name": "RJ Lester Jr.",
-        "pos": "CB",
-        "snaps": 29,
-        "cov_grade": 52.6,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 1,
-        "missed_tackle_pct": 0.0,
-        "snaps_box": 2,
-        "snaps_corner": 21,
-        "snaps_slot": 5,
-        "snaps_fs": 1
-      },
-      {
-        "name": "Garrick Martin",
-        "pos": "S",
-        "snaps": 14,
-        "cov_grade": 66.5,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 2,
-        "missed_tackle_pct": 25.0,
-        "snaps_box": 12,
-        "snaps_corner": 0,
-        "snaps_slot": 0,
-        "snaps_fs": 2
-      },
-      {
-        "name": "Cooper Lai",
-        "pos": "CB",
-        "snaps": 4,
-        "cov_grade": 52.1,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 0,
-        "missed_tackle_pct": null,
-        "snaps_box": 0,
-        "snaps_corner": 0,
-        "snaps_slot": 4,
-        "snaps_fs": 0
-      }
-    ],
-    "kansas": [
-      {
-        "name": "O.J. Burroughs",
-        "pos": "S",
-        "snaps": 768,
-        "cov_grade": 59.3,
-        "ints": 1,
-        "pbu": 3,
-        "tackles": 56,
-        "missed_tackle_pct": 20.9,
-        "snaps_box": 111,
-        "snaps_corner": 0,
-        "snaps_slot": 63,
-        "snaps_fs": 589
-      },
-      {
-        "name": "Mello Dotson",
-        "pos": "CB",
-        "snaps": 761,
-        "cov_grade": 78.3,
-        "ints": 5,
-        "pbu": 5,
-        "tackles": 46,
-        "missed_tackle_pct": 19.7,
-        "snaps_box": 56,
-        "snaps_corner": 691,
-        "snaps_slot": 6,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Cobee Bryant",
-        "pos": "CB",
-        "snaps": 745,
-        "cov_grade": 76.9,
-        "ints": 4,
-        "pbu": 4,
-        "tackles": 40,
-        "missed_tackle_pct": 8.5,
-        "snaps_box": 60,
-        "snaps_corner": 641,
-        "snaps_slot": 42,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Marvin Grant",
-        "pos": "S",
-        "snaps": 596,
-        "cov_grade": 58.5,
-        "ints": 0,
-        "pbu": 3,
-        "tackles": 45,
-        "missed_tackle_pct": 11.3,
-        "snaps_box": 129,
-        "snaps_corner": 0,
-        "snaps_slot": 367,
-        "snaps_fs": 84
-      },
-      {
-        "name": "Taylor Davis",
-        "pos": "S",
-        "snaps": 317,
-        "cov_grade": 53.1,
-        "ints": 0,
-        "pbu": 1,
-        "tackles": 27,
-        "missed_tackle_pct": 13.6,
-        "snaps_box": 102,
-        "snaps_corner": 1,
-        "snaps_slot": 43,
-        "snaps_fs": 170
-      },
-      {
-        "name": "Devin Dye",
-        "pos": "S",
-        "snaps": 163,
-        "cov_grade": 46.8,
-        "ints": 1,
-        "pbu": 0,
-        "tackles": 10,
-        "missed_tackle_pct": 23.8,
-        "snaps_box": 38,
-        "snaps_corner": 0,
-        "snaps_slot": 55,
-        "snaps_fs": 67
-      },
-      {
-        "name": "Jalen Todd",
-        "pos": "CB",
-        "snaps": 151,
-        "cov_grade": 61.1,
-        "ints": 0,
-        "pbu": 2,
-        "tackles": 8,
-        "missed_tackle_pct": 0.0,
-        "snaps_box": 31,
-        "snaps_corner": 24,
-        "snaps_slot": 93,
-        "snaps_fs": 2
-      },
-      {
-        "name": "Jalen Dye",
-        "pos": "S",
-        "snaps": 131,
-        "cov_grade": 53.5,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 14,
-        "missed_tackle_pct": 11.8,
-        "snaps_box": 34,
-        "snaps_corner": 1,
-        "snaps_slot": 23,
-        "snaps_fs": 72
-      },
-      {
-        "name": "Damarius McGhee",
-        "pos": "CB",
-        "snaps": 62,
-        "cov_grade": 56.5,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 8,
-        "missed_tackle_pct": 0.0,
-        "snaps_box": 4,
-        "snaps_corner": 56,
-        "snaps_slot": 2,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Kaleb Purdy",
-        "pos": "S",
-        "snaps": 56,
-        "cov_grade": 52.3,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 3,
-        "missed_tackle_pct": 20.0,
-        "snaps_box": 11,
-        "snaps_corner": 0,
-        "snaps_slot": 11,
-        "snaps_fs": 33
-      },
-      {
-        "name": "Mason Ellis",
-        "pos": "S",
-        "snaps": 56,
-        "cov_grade": 62.0,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 2,
-        "missed_tackle_pct": 25.0,
-        "snaps_box": 14,
-        "snaps_corner": 0,
-        "snaps_slot": 7,
-        "snaps_fs": 35
-      },
-      {
-        "name": "Brian Dilworth",
-        "pos": "CB",
-        "snaps": 18,
-        "cov_grade": 51.8,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 1,
-        "missed_tackle_pct": 50.0,
-        "snaps_box": 3,
-        "snaps_corner": 15,
-        "snaps_slot": 0,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Jameel Croft Jr.",
-        "pos": "CB",
-        "snaps": 2,
-        "cov_grade": 62.3,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 0,
-        "missed_tackle_pct": null,
-        "snaps_box": 0,
-        "snaps_corner": 1,
-        "snaps_slot": 0,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Logan Brantley",
-        "pos": "CB",
-        "snaps": 1,
-        "cov_grade": 52.7,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 0,
-        "missed_tackle_pct": 100.0,
-        "snaps_box": 1,
-        "snaps_corner": 0,
-        "snaps_slot": 0,
-        "snaps_fs": 0
-      }
-    ],
-    "north_texas": [
-      {
-        "name": "Ridge Texada",
-        "pos": "CB",
-        "snaps": 903,
-        "cov_grade": 72.0,
-        "ints": 1,
-        "pbu": 6,
-        "tackles": 45,
-        "missed_tackle_pct": 26.2,
-        "snaps_box": 115,
-        "snaps_corner": 732,
-        "snaps_slot": 39,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Jayden Hill",
-        "pos": "S",
-        "snaps": 769,
-        "cov_grade": 53.3,
-        "ints": 1,
-        "pbu": 2,
-        "tackles": 81,
-        "missed_tackle_pct": 14.2,
-        "snaps_box": 432,
-        "snaps_corner": 7,
-        "snaps_slot": 95,
-        "snaps_fs": 226
-      },
-      {
-        "name": "Brian Nelson II",
-        "pos": "CB",
-        "snaps": 675,
-        "cov_grade": 70.2,
-        "ints": 4,
-        "pbu": 4,
-        "tackles": 48,
-        "missed_tackle_pct": 14.0,
-        "snaps_box": 113,
-        "snaps_corner": 535,
-        "snaps_slot": 8,
-        "snaps_fs": 1
-      },
-      {
-        "name": "Evan Jackson",
-        "pos": "S",
-        "snaps": 636,
-        "cov_grade": 61.6,
-        "ints": 3,
-        "pbu": 4,
-        "tackles": 48,
-        "missed_tackle_pct": 16.4,
-        "snaps_box": 351,
-        "snaps_corner": 9,
-        "snaps_slot": 208,
-        "snaps_fs": 64
-      },
-      {
-        "name": "Quinton Hammonds",
-        "pos": "S",
-        "snaps": 445,
-        "cov_grade": 62.8,
-        "ints": 1,
-        "pbu": 1,
-        "tackles": 43,
-        "missed_tackle_pct": 11.1,
-        "snaps_box": 306,
-        "snaps_corner": 4,
-        "snaps_slot": 93,
-        "snaps_fs": 39
-      },
-      {
-        "name": "Taylor Starling",
-        "pos": "CB",
-        "snaps": 320,
-        "cov_grade": 65.7,
-        "ints": 0,
-        "pbu": 3,
-        "tackles": 20,
-        "missed_tackle_pct": 18.5,
-        "snaps_box": 33,
-        "snaps_corner": 272,
-        "snaps_slot": 8,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Jayven Anderson",
-        "pos": "S",
-        "snaps": 181,
-        "cov_grade": 49.0,
-        "ints": 0,
-        "pbu": 1,
-        "tackles": 13,
-        "missed_tackle_pct": 5.9,
-        "snaps_box": 140,
-        "snaps_corner": 0,
-        "snaps_slot": 19,
-        "snaps_fs": 22
-      },
-      {
-        "name": "Kollin Lewis",
-        "pos": "S",
-        "snaps": 143,
-        "cov_grade": 48.8,
-        "ints": 0,
-        "pbu": 1,
-        "tackles": 11,
-        "missed_tackle_pct": 26.3,
-        "snaps_box": 51,
-        "snaps_corner": 13,
-        "snaps_slot": 75,
-        "snaps_fs": 4
-      },
-      {
-        "name": "Kamdon McFarland",
-        "pos": "S",
-        "snaps": 141,
-        "cov_grade": 49.8,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 8,
-        "missed_tackle_pct": 23.5,
-        "snaps_box": 94,
-        "snaps_corner": 0,
-        "snaps_slot": 37,
-        "snaps_fs": 7
-      },
-      {
-        "name": "Kerry Williams II",
-        "pos": "CB",
-        "snaps": 113,
-        "cov_grade": 67.8,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 3,
-        "missed_tackle_pct": 20.0,
-        "snaps_box": 23,
-        "snaps_corner": 83,
-        "snaps_slot": 6,
-        "snaps_fs": 0
-      },
-      {
-        "name": "BJ Allen Jr.",
-        "pos": "S",
-        "snaps": 63,
-        "cov_grade": 59.1,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 4,
-        "missed_tackle_pct": 12.5,
-        "snaps_box": 37,
-        "snaps_corner": 0,
-        "snaps_slot": 15,
-        "snaps_fs": 11
-      },
-      {
-        "name": "Gabe Stroud",
-        "pos": "CB",
-        "snaps": 40,
-        "cov_grade": 53.2,
-        "ints": 0,
-        "pbu": 1,
-        "tackles": 5,
-        "missed_tackle_pct": 14.3,
-        "snaps_box": 6,
-        "snaps_corner": 34,
-        "snaps_slot": 0,
-        "snaps_fs": 0
-      },
-      {
-        "name": "Chris Gant Jr.",
-        "pos": "S",
-        "snaps": 35,
-        "cov_grade": 65.1,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 6,
-        "missed_tackle_pct": 0.0,
-        "snaps_box": 25,
-        "snaps_corner": 0,
-        "snaps_slot": 4,
-        "snaps_fs": 4
-      },
-      {
-        "name": "Alphie Guillory",
-        "pos": "S",
-        "snaps": 28,
-        "cov_grade": 36.1,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 1,
-        "missed_tackle_pct": 33.3,
-        "snaps_box": 13,
-        "snaps_corner": 0,
-        "snaps_slot": 3,
-        "snaps_fs": 12
-      },
-      {
-        "name": "Matthew Moore",
-        "pos": "CB",
-        "snaps": 12,
-        "cov_grade": 62.7,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 1,
-        "missed_tackle_pct": 0.0,
-        "snaps_box": 3,
-        "snaps_corner": 0,
-        "snaps_slot": 8,
-        "snaps_fs": 0
-      },
-      {
-        "name": "X'Avion Brice",
-        "pos": "CB",
-        "snaps": 2,
-        "cov_grade": null,
-        "ints": 0,
-        "pbu": 0,
-        "tackles": 0,
-        "missed_tackle_pct": null,
-        "snaps_box": 1,
-        "snaps_corner": 1,
-        "snaps_slot": 0,
-        "snaps_fs": 0
-      }
-    ]
+  "source": "PFF NCAA defense (2025 from defense_summary_2025_full.csv, 2024 from pff_defense_2014_2025.csv)",
+  "working_year": 2025,
+  "db_rooms": {
+    "2025": {
+      "maryland": [
+        {
+          "name": "Dontay Joyner",
+          "pos": "CB",
+          "snaps": 726,
+          "cov_grade": 74.1,
+          "ints": 2,
+          "pbu": 5,
+          "season": 2025
+        },
+        {
+          "name": "Jalen Huskey",
+          "pos": "S",
+          "snaps": 678,
+          "cov_grade": 83.5,
+          "ints": 4,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "Jamare Glasker",
+          "pos": "CB",
+          "snaps": 616,
+          "cov_grade": 62.8,
+          "ints": 4,
+          "pbu": 4,
+          "season": 2025
+        },
+        {
+          "name": "Lavain Scruggs",
+          "pos": "S",
+          "snaps": 558,
+          "cov_grade": 63.0,
+          "ints": 2,
+          "pbu": 2,
+          "season": 2025
+        },
+        {
+          "name": "La'khi Roland",
+          "pos": "CB",
+          "snaps": 376,
+          "cov_grade": 71.0,
+          "ints": 3,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Messiah Delhomme",
+          "pos": "S",
+          "snaps": 375,
+          "cov_grade": 57.9,
+          "ints": 1,
+          "pbu": 3,
+          "season": 2025
+        },
+        {
+          "name": "Kevyn Humes",
+          "pos": "CB",
+          "snaps": 330,
+          "cov_grade": 65.3,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "Braydon Lee",
+          "pos": "CB",
+          "snaps": 282,
+          "cov_grade": 64.8,
+          "ints": 1,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "Jayden Shipps",
+          "pos": "CB",
+          "snaps": 147,
+          "cov_grade": 47.3,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Gavin Edwards",
+          "pos": "S",
+          "snaps": 129,
+          "cov_grade": 63.6,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Ricardo Cooper Jr.",
+          "pos": "CB",
+          "snaps": 11,
+          "cov_grade": 92.2,
+          "ints": 1,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Lloyd Irvin III",
+          "pos": "CB",
+          "snaps": 4,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Shamar McIntosh",
+          "pos": "S",
+          "snaps": 4,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Alex Moore",
+          "pos": "S",
+          "snaps": 2,
+          "cov_grade": 60.0,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Mekhai White",
+          "pos": "CB",
+          "snaps": 2,
+          "cov_grade": 60.0,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        }
+      ],
+      "oklahoma_state": [
+        {
+          "name": "Kenneth Harris",
+          "pos": "CB",
+          "snaps": 669,
+          "cov_grade": 46.3,
+          "ints": 0,
+          "pbu": 8,
+          "season": 2025
+        },
+        {
+          "name": "Parker Robertson",
+          "pos": "S",
+          "snaps": 586,
+          "cov_grade": 74.8,
+          "ints": 2,
+          "pbu": 4,
+          "season": 2025
+        },
+        {
+          "name": "Cam Smith",
+          "pos": "CB",
+          "snaps": 577,
+          "cov_grade": 62.0,
+          "ints": 1,
+          "pbu": 3,
+          "season": 2025
+        },
+        {
+          "name": "Kale Smith",
+          "pos": "CB",
+          "snaps": 293,
+          "cov_grade": 57.4,
+          "ints": 1,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "Landyn Cleveland",
+          "pos": "S",
+          "snaps": 288,
+          "cov_grade": 54.4,
+          "ints": 0,
+          "pbu": 2,
+          "season": 2025
+        },
+        {
+          "name": "Mordecai McDaniel",
+          "pos": "S",
+          "snaps": 287,
+          "cov_grade": 61.5,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "Eric Fletcher Jr.",
+          "pos": "CB",
+          "snaps": 271,
+          "cov_grade": 58.3,
+          "ints": 0,
+          "pbu": 2,
+          "season": 2025
+        },
+        {
+          "name": "Raymond Gay II",
+          "pos": "S",
+          "snaps": 265,
+          "cov_grade": 54.8,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "LaDainian Fields",
+          "pos": "CB",
+          "snaps": 255,
+          "cov_grade": 77.6,
+          "ints": 2,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "Dylan Smith",
+          "pos": "S",
+          "snaps": 251,
+          "cov_grade": 56.0,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "JK Johnson",
+          "pos": "CB",
+          "snaps": 244,
+          "cov_grade": 57.6,
+          "ints": 0,
+          "pbu": 2,
+          "season": 2025
+        },
+        {
+          "name": "David Kabongo",
+          "pos": "S",
+          "snaps": 121,
+          "cov_grade": 52.5,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Kobi Foreman",
+          "pos": "CB",
+          "snaps": 23,
+          "cov_grade": 29.8,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Draden Fullbright",
+          "pos": "CB",
+          "snaps": 11,
+          "cov_grade": 53.0,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Jaylin Davies",
+          "pos": "CB",
+          "snaps": 10,
+          "cov_grade": 62.6,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "DeAndre Boykins",
+          "pos": "S",
+          "snaps": 1,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Cameron Epps",
+          "pos": "CB",
+          "snaps": 1,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Cooper Lai",
+          "pos": "CB",
+          "snaps": 1,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        }
+      ],
+      "kansas": [
+        {
+          "name": "Lyrik Rawls",
+          "pos": "S",
+          "snaps": 632,
+          "cov_grade": 72.8,
+          "ints": 1,
+          "pbu": 4,
+          "season": 2025
+        },
+        {
+          "name": "Jalen Todd",
+          "pos": "CB",
+          "snaps": 611,
+          "cov_grade": 71.3,
+          "ints": 0,
+          "pbu": 5,
+          "season": 2025
+        },
+        {
+          "name": "Taylor Davis",
+          "pos": "S",
+          "snaps": 591,
+          "cov_grade": 52.5,
+          "ints": 1,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Austin Alexander",
+          "pos": "CB",
+          "snaps": 542,
+          "cov_grade": 62.2,
+          "ints": 0,
+          "pbu": 2,
+          "season": 2025
+        },
+        {
+          "name": "DJ Graham II",
+          "pos": "CB",
+          "snaps": 494,
+          "cov_grade": 64.0,
+          "ints": 0,
+          "pbu": 3,
+          "season": 2025
+        },
+        {
+          "name": "Syeed Gibbs",
+          "pos": "CB",
+          "snaps": 345,
+          "cov_grade": 58.7,
+          "ints": 0,
+          "pbu": 2,
+          "season": 2025
+        },
+        {
+          "name": "Devin Dye",
+          "pos": "S",
+          "snaps": 272,
+          "cov_grade": 72.8,
+          "ints": 1,
+          "pbu": 2,
+          "season": 2025
+        },
+        {
+          "name": "Mason Ellis",
+          "pos": "S",
+          "snaps": 168,
+          "cov_grade": 60.2,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Jahlil Hurley",
+          "pos": "CB",
+          "snaps": 145,
+          "cov_grade": 64.3,
+          "ints": 0,
+          "pbu": 2,
+          "season": 2025
+        },
+        {
+          "name": "Jalen Dye",
+          "pos": "S",
+          "snaps": 99,
+          "cov_grade": 63.8,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Laquan Robinson",
+          "pos": "CB",
+          "snaps": 10,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Landon Nelson",
+          "pos": "S",
+          "snaps": 7,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Jacoby Davis",
+          "pos": "CB",
+          "snaps": 6,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Jameel Croft Jr.",
+          "pos": "CB",
+          "snaps": 2,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        }
+      ],
+      "north_texas": [
+        {
+          "name": "Will Jones II",
+          "pos": "S",
+          "snaps": 886,
+          "cov_grade": 80.2,
+          "ints": 3,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "David Fisher",
+          "pos": "CB",
+          "snaps": 718,
+          "cov_grade": 80.7,
+          "ints": 1,
+          "pbu": 7,
+          "season": 2025
+        },
+        {
+          "name": "Da'Veawn Armstead",
+          "pos": "CB",
+          "snaps": 702,
+          "cov_grade": 71.1,
+          "ints": 2,
+          "pbu": 5,
+          "season": 2025
+        },
+        {
+          "name": "Patrick Smith-Young",
+          "pos": "S",
+          "snaps": 659,
+          "cov_grade": 80.5,
+          "ints": 0,
+          "pbu": 3,
+          "season": 2025
+        },
+        {
+          "name": "Quinton Hammonds",
+          "pos": "S",
+          "snaps": 582,
+          "cov_grade": 58.5,
+          "ints": 2,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "Evan Jackson",
+          "pos": "S",
+          "snaps": 458,
+          "cov_grade": 65.8,
+          "ints": 2,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "Kollin Lewis",
+          "pos": "CB",
+          "snaps": 437,
+          "cov_grade": 77.0,
+          "ints": 2,
+          "pbu": 1,
+          "season": 2025
+        },
+        {
+          "name": "BJ Allen Jr.",
+          "pos": "CB",
+          "snaps": 199,
+          "cov_grade": 65.3,
+          "ints": 0,
+          "pbu": 3,
+          "season": 2025
+        },
+        {
+          "name": "Jackson Lataimua",
+          "pos": "S",
+          "snaps": 100,
+          "cov_grade": 37.9,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Chase Canada",
+          "pos": "CB",
+          "snaps": 79,
+          "cov_grade": 68.0,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Gabe Stroud",
+          "pos": "CB",
+          "snaps": 35,
+          "cov_grade": 46.6,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Tyrane Stewart",
+          "pos": "CB",
+          "snaps": 33,
+          "cov_grade": 62.8,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Julian Knox",
+          "pos": "S",
+          "snaps": 25,
+          "cov_grade": 66.9,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Kamdon McFarland",
+          "pos": "CB",
+          "snaps": 4,
+          "cov_grade": 61.5,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        },
+        {
+          "name": "Harrison Dempsey",
+          "pos": "S",
+          "snaps": 2,
+          "cov_grade": 60.0,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2025
+        }
+      ]
+    },
+    "2024": {
+      "maryland": [
+        {
+          "name": "Dante Trader Jr.",
+          "pos": "S",
+          "snaps": 578,
+          "cov_grade": 59.5,
+          "ints": 1,
+          "pbu": 4,
+          "season": 2024
+        },
+        {
+          "name": "Jalen Huskey",
+          "pos": "S",
+          "snaps": 570,
+          "cov_grade": 68.1,
+          "ints": 3,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Glendon Miller",
+          "pos": "S",
+          "snaps": 547,
+          "cov_grade": 75.3,
+          "ints": 3,
+          "pbu": 3,
+          "season": 2024
+        },
+        {
+          "name": "Perry Fisher",
+          "pos": "CB",
+          "snaps": 501,
+          "cov_grade": 56.1,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Lavain Scruggs",
+          "pos": "S",
+          "snaps": 375,
+          "cov_grade": 59.4,
+          "ints": 1,
+          "pbu": 3,
+          "season": 2024
+        },
+        {
+          "name": "La'khi Roland",
+          "pos": "CB",
+          "snaps": 291,
+          "cov_grade": 61.2,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Kevis Thomas",
+          "pos": "CB",
+          "snaps": 289,
+          "cov_grade": 40.1,
+          "ints": 0,
+          "pbu": 2,
+          "season": 2024
+        },
+        {
+          "name": "Chantz Harley",
+          "pos": "CB",
+          "snaps": 185,
+          "cov_grade": 66.0,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Kevyn Humes",
+          "pos": "CB",
+          "snaps": 163,
+          "cov_grade": 56.5,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Judah Jenkins",
+          "pos": "CB",
+          "snaps": 145,
+          "cov_grade": 47.4,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Brandon Jacob Jr.",
+          "pos": "S",
+          "snaps": 120,
+          "cov_grade": 51.6,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Lionell Whitaker",
+          "pos": "CB",
+          "snaps": 90,
+          "cov_grade": 54.3,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Braydon Lee",
+          "pos": "CB",
+          "snaps": 61,
+          "cov_grade": 56.6,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Rex Fleming",
+          "pos": "S",
+          "snaps": 36,
+          "cov_grade": 72.1,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Jonathan Akins",
+          "pos": "CB",
+          "snaps": 21,
+          "cov_grade": 57.6,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Shamar McIntosh",
+          "pos": "S",
+          "snaps": 11,
+          "cov_grade": 60.9,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Alex Moore",
+          "pos": "S",
+          "snaps": 2,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        }
+      ],
+      "oklahoma_state": [
+        {
+          "name": "Korie Black",
+          "pos": "CB",
+          "snaps": 690,
+          "cov_grade": 74.5,
+          "ints": 3,
+          "pbu": 9,
+          "season": 2024
+        },
+        {
+          "name": "Dylan Smith",
+          "pos": "S",
+          "snaps": 592,
+          "cov_grade": 59.0,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Trey Rucker",
+          "pos": "S",
+          "snaps": 585,
+          "cov_grade": 54.3,
+          "ints": 2,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Cam Smith",
+          "pos": "CB",
+          "snaps": 554,
+          "cov_grade": 60.5,
+          "ints": 1,
+          "pbu": 7,
+          "season": 2024
+        },
+        {
+          "name": "Kobe Hylton",
+          "pos": "CB",
+          "snaps": 519,
+          "cov_grade": 59.2,
+          "ints": 1,
+          "pbu": 2,
+          "season": 2024
+        },
+        {
+          "name": "Kale Smith",
+          "pos": "CB",
+          "snaps": 394,
+          "cov_grade": 47.9,
+          "ints": 1,
+          "pbu": 4,
+          "season": 2024
+        },
+        {
+          "name": "Parker Robertson",
+          "pos": "S",
+          "snaps": 340,
+          "cov_grade": 56.1,
+          "ints": 2,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Lyrik Rawls",
+          "pos": "S",
+          "snaps": 220,
+          "cov_grade": 75.0,
+          "ints": 1,
+          "pbu": 3,
+          "season": 2024
+        },
+        {
+          "name": "Cameron Epps",
+          "pos": "CB",
+          "snaps": 165,
+          "cov_grade": 56.4,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "David Kabongo",
+          "pos": "S",
+          "snaps": 95,
+          "cov_grade": 65.3,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Kenneth Harris",
+          "pos": "CB",
+          "snaps": 89,
+          "cov_grade": 75.2,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Landyn Cleveland",
+          "pos": "CB",
+          "snaps": 53,
+          "cov_grade": 36.9,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Raymond Gay II",
+          "pos": "CB",
+          "snaps": 42,
+          "cov_grade": 67.5,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "RJ Lester Jr.",
+          "pos": "CB",
+          "snaps": 29,
+          "cov_grade": 52.6,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Garrick Martin",
+          "pos": "S",
+          "snaps": 14,
+          "cov_grade": 66.5,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Cooper Lai",
+          "pos": "CB",
+          "snaps": 4,
+          "cov_grade": 52.1,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        }
+      ],
+      "kansas": [
+        {
+          "name": "O.J. Burroughs",
+          "pos": "S",
+          "snaps": 768,
+          "cov_grade": 59.3,
+          "ints": 1,
+          "pbu": 3,
+          "season": 2024
+        },
+        {
+          "name": "Mello Dotson",
+          "pos": "CB",
+          "snaps": 761,
+          "cov_grade": 78.3,
+          "ints": 5,
+          "pbu": 5,
+          "season": 2024
+        },
+        {
+          "name": "Cobee Bryant",
+          "pos": "CB",
+          "snaps": 745,
+          "cov_grade": 76.9,
+          "ints": 4,
+          "pbu": 4,
+          "season": 2024
+        },
+        {
+          "name": "Marvin Grant",
+          "pos": "S",
+          "snaps": 596,
+          "cov_grade": 58.5,
+          "ints": 0,
+          "pbu": 3,
+          "season": 2024
+        },
+        {
+          "name": "Taylor Davis",
+          "pos": "S",
+          "snaps": 317,
+          "cov_grade": 53.1,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Devin Dye",
+          "pos": "S",
+          "snaps": 163,
+          "cov_grade": 46.8,
+          "ints": 1,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Jalen Todd",
+          "pos": "CB",
+          "snaps": 151,
+          "cov_grade": 61.1,
+          "ints": 0,
+          "pbu": 2,
+          "season": 2024
+        },
+        {
+          "name": "Jalen Dye",
+          "pos": "S",
+          "snaps": 131,
+          "cov_grade": 53.5,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Damarius McGhee",
+          "pos": "CB",
+          "snaps": 62,
+          "cov_grade": 56.5,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Kaleb Purdy",
+          "pos": "S",
+          "snaps": 56,
+          "cov_grade": 52.3,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Mason Ellis",
+          "pos": "S",
+          "snaps": 56,
+          "cov_grade": 62.0,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Brian Dilworth",
+          "pos": "CB",
+          "snaps": 18,
+          "cov_grade": 51.8,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Jameel Croft Jr.",
+          "pos": "CB",
+          "snaps": 2,
+          "cov_grade": 62.3,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Logan Brantley",
+          "pos": "CB",
+          "snaps": 1,
+          "cov_grade": 52.7,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        }
+      ],
+      "north_texas": [
+        {
+          "name": "Ridge Texada",
+          "pos": "CB",
+          "snaps": 903,
+          "cov_grade": 72.0,
+          "ints": 1,
+          "pbu": 6,
+          "season": 2024
+        },
+        {
+          "name": "Jayden Hill",
+          "pos": "S",
+          "snaps": 769,
+          "cov_grade": 53.3,
+          "ints": 1,
+          "pbu": 2,
+          "season": 2024
+        },
+        {
+          "name": "Brian Nelson II",
+          "pos": "CB",
+          "snaps": 675,
+          "cov_grade": 70.2,
+          "ints": 4,
+          "pbu": 4,
+          "season": 2024
+        },
+        {
+          "name": "Evan Jackson",
+          "pos": "S",
+          "snaps": 636,
+          "cov_grade": 61.6,
+          "ints": 3,
+          "pbu": 4,
+          "season": 2024
+        },
+        {
+          "name": "Quinton Hammonds",
+          "pos": "S",
+          "snaps": 445,
+          "cov_grade": 62.8,
+          "ints": 1,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Taylor Starling",
+          "pos": "CB",
+          "snaps": 320,
+          "cov_grade": 65.7,
+          "ints": 0,
+          "pbu": 3,
+          "season": 2024
+        },
+        {
+          "name": "Jayven Anderson",
+          "pos": "S",
+          "snaps": 181,
+          "cov_grade": 49.0,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Kollin Lewis",
+          "pos": "S",
+          "snaps": 143,
+          "cov_grade": 48.8,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Kamdon McFarland",
+          "pos": "S",
+          "snaps": 141,
+          "cov_grade": 49.8,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Kerry Williams II",
+          "pos": "CB",
+          "snaps": 113,
+          "cov_grade": 67.8,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "BJ Allen Jr.",
+          "pos": "S",
+          "snaps": 63,
+          "cov_grade": 59.1,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Gabe Stroud",
+          "pos": "CB",
+          "snaps": 40,
+          "cov_grade": 53.2,
+          "ints": 0,
+          "pbu": 1,
+          "season": 2024
+        },
+        {
+          "name": "Chris Gant Jr.",
+          "pos": "S",
+          "snaps": 35,
+          "cov_grade": 65.1,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Alphie Guillory",
+          "pos": "S",
+          "snaps": 28,
+          "cov_grade": 36.1,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "Matthew Moore",
+          "pos": "CB",
+          "snaps": 12,
+          "cov_grade": 62.7,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        },
+        {
+          "name": "X'Avion Brice",
+          "pos": "CB",
+          "snaps": 2,
+          "cov_grade": null,
+          "ints": 0,
+          "pbu": 0,
+          "season": 2024
+        }
+      ]
+    }
+  },
+  "year_over_year_delta": {
+    "maryland": {
+      "departed_2024_to_2025": [
+        {
+          "name": "Dante Trader Jr.",
+          "pos": "S",
+          "snaps_2024": 578,
+          "cov_2024": 59.5
+        },
+        {
+          "name": "Glendon Miller",
+          "pos": "S",
+          "snaps_2024": 547,
+          "cov_2024": 75.3
+        },
+        {
+          "name": "Perry Fisher",
+          "pos": "CB",
+          "snaps_2024": 501,
+          "cov_2024": 56.1
+        },
+        {
+          "name": "Kevis Thomas",
+          "pos": "CB",
+          "snaps_2024": 289,
+          "cov_2024": 40.1
+        },
+        {
+          "name": "Chantz Harley",
+          "pos": "CB",
+          "snaps_2024": 185,
+          "cov_2024": 66.0
+        },
+        {
+          "name": "Judah Jenkins",
+          "pos": "CB",
+          "snaps_2024": 145,
+          "cov_2024": 47.4
+        },
+        {
+          "name": "Brandon Jacob Jr.",
+          "pos": "S",
+          "snaps_2024": 120,
+          "cov_2024": 51.6
+        },
+        {
+          "name": "Lionell Whitaker",
+          "pos": "CB",
+          "snaps_2024": 90,
+          "cov_2024": 54.3
+        },
+        {
+          "name": "Rex Fleming",
+          "pos": "S",
+          "snaps_2024": 36,
+          "cov_2024": 72.1
+        },
+        {
+          "name": "Jonathan Akins",
+          "pos": "CB",
+          "snaps_2024": 21,
+          "cov_2024": 57.6
+        }
+      ],
+      "arrived_2024_to_2025": [
+        {
+          "name": "Dontay Joyner",
+          "pos": "CB",
+          "snaps_2025": 726,
+          "cov_2025": 74.1
+        },
+        {
+          "name": "Jamare Glasker",
+          "pos": "CB",
+          "snaps_2025": 616,
+          "cov_2025": 62.8
+        },
+        {
+          "name": "Messiah Delhomme",
+          "pos": "S",
+          "snaps_2025": 375,
+          "cov_2025": 57.9
+        },
+        {
+          "name": "Jayden Shipps",
+          "pos": "CB",
+          "snaps_2025": 147,
+          "cov_2025": 47.3
+        },
+        {
+          "name": "Gavin Edwards",
+          "pos": "S",
+          "snaps_2025": 129,
+          "cov_2025": 63.6
+        },
+        {
+          "name": "Ricardo Cooper Jr.",
+          "pos": "CB",
+          "snaps_2025": 11,
+          "cov_2025": 92.2
+        },
+        {
+          "name": "Lloyd Irvin III",
+          "pos": "CB",
+          "snaps_2025": 4,
+          "cov_2025": null
+        },
+        {
+          "name": "Mekhai White",
+          "pos": "CB",
+          "snaps_2025": 2,
+          "cov_2025": 60.0
+        }
+      ]
+    },
+    "oklahoma_state": {
+      "departed_2024_to_2025": [
+        {
+          "name": "Korie Black",
+          "pos": "CB",
+          "snaps_2024": 690,
+          "cov_2024": 74.5
+        },
+        {
+          "name": "Trey Rucker",
+          "pos": "S",
+          "snaps_2024": 585,
+          "cov_2024": 54.3
+        },
+        {
+          "name": "Kobe Hylton",
+          "pos": "CB",
+          "snaps_2024": 519,
+          "cov_2024": 59.2
+        },
+        {
+          "name": "Lyrik Rawls",
+          "pos": "S",
+          "snaps_2024": 220,
+          "cov_2024": 75.0
+        },
+        {
+          "name": "RJ Lester Jr.",
+          "pos": "CB",
+          "snaps_2024": 29,
+          "cov_2024": 52.6
+        },
+        {
+          "name": "Garrick Martin",
+          "pos": "S",
+          "snaps_2024": 14,
+          "cov_2024": 66.5
+        }
+      ],
+      "arrived_2024_to_2025": [
+        {
+          "name": "Mordecai McDaniel",
+          "pos": "S",
+          "snaps_2025": 287,
+          "cov_2025": 61.5
+        },
+        {
+          "name": "Eric Fletcher Jr.",
+          "pos": "CB",
+          "snaps_2025": 271,
+          "cov_2025": 58.3
+        },
+        {
+          "name": "LaDainian Fields",
+          "pos": "CB",
+          "snaps_2025": 255,
+          "cov_2025": 77.6
+        },
+        {
+          "name": "JK Johnson",
+          "pos": "CB",
+          "snaps_2025": 244,
+          "cov_2025": 57.6
+        },
+        {
+          "name": "Kobi Foreman",
+          "pos": "CB",
+          "snaps_2025": 23,
+          "cov_2025": 29.8
+        },
+        {
+          "name": "Draden Fullbright",
+          "pos": "CB",
+          "snaps_2025": 11,
+          "cov_2025": 53.0
+        },
+        {
+          "name": "Jaylin Davies",
+          "pos": "CB",
+          "snaps_2025": 10,
+          "cov_2025": 62.6
+        },
+        {
+          "name": "DeAndre Boykins",
+          "pos": "S",
+          "snaps_2025": 1,
+          "cov_2025": null
+        }
+      ]
+    },
+    "kansas": {
+      "departed_2024_to_2025": [
+        {
+          "name": "O.J. Burroughs",
+          "pos": "S",
+          "snaps_2024": 768,
+          "cov_2024": 59.3
+        },
+        {
+          "name": "Mello Dotson",
+          "pos": "CB",
+          "snaps_2024": 761,
+          "cov_2024": 78.3
+        },
+        {
+          "name": "Cobee Bryant",
+          "pos": "CB",
+          "snaps_2024": 745,
+          "cov_2024": 76.9
+        },
+        {
+          "name": "Marvin Grant",
+          "pos": "S",
+          "snaps_2024": 596,
+          "cov_2024": 58.5
+        },
+        {
+          "name": "Damarius McGhee",
+          "pos": "CB",
+          "snaps_2024": 62,
+          "cov_2024": 56.5
+        },
+        {
+          "name": "Kaleb Purdy",
+          "pos": "S",
+          "snaps_2024": 56,
+          "cov_2024": 52.3
+        },
+        {
+          "name": "Brian Dilworth",
+          "pos": "CB",
+          "snaps_2024": 18,
+          "cov_2024": 51.8
+        },
+        {
+          "name": "Logan Brantley",
+          "pos": "CB",
+          "snaps_2024": 1,
+          "cov_2024": 52.7
+        }
+      ],
+      "arrived_2024_to_2025": [
+        {
+          "name": "Lyrik Rawls",
+          "pos": "S",
+          "snaps_2025": 632,
+          "cov_2025": 72.8
+        },
+        {
+          "name": "Austin Alexander",
+          "pos": "CB",
+          "snaps_2025": 542,
+          "cov_2025": 62.2
+        },
+        {
+          "name": "DJ Graham II",
+          "pos": "CB",
+          "snaps_2025": 494,
+          "cov_2025": 64.0
+        },
+        {
+          "name": "Syeed Gibbs",
+          "pos": "CB",
+          "snaps_2025": 345,
+          "cov_2025": 58.7
+        },
+        {
+          "name": "Jahlil Hurley",
+          "pos": "CB",
+          "snaps_2025": 145,
+          "cov_2025": 64.3
+        },
+        {
+          "name": "Laquan Robinson",
+          "pos": "CB",
+          "snaps_2025": 10,
+          "cov_2025": null
+        },
+        {
+          "name": "Landon Nelson",
+          "pos": "S",
+          "snaps_2025": 7,
+          "cov_2025": null
+        },
+        {
+          "name": "Jacoby Davis",
+          "pos": "CB",
+          "snaps_2025": 6,
+          "cov_2025": null
+        }
+      ]
+    },
+    "north_texas": {
+      "departed_2024_to_2025": [
+        {
+          "name": "Ridge Texada",
+          "pos": "CB",
+          "snaps_2024": 903,
+          "cov_2024": 72.0
+        },
+        {
+          "name": "Jayden Hill",
+          "pos": "S",
+          "snaps_2024": 769,
+          "cov_2024": 53.3
+        },
+        {
+          "name": "Brian Nelson II",
+          "pos": "CB",
+          "snaps_2024": 675,
+          "cov_2024": 70.2
+        },
+        {
+          "name": "Taylor Starling",
+          "pos": "CB",
+          "snaps_2024": 320,
+          "cov_2024": 65.7
+        },
+        {
+          "name": "Jayven Anderson",
+          "pos": "S",
+          "snaps_2024": 181,
+          "cov_2024": 49.0
+        },
+        {
+          "name": "Kerry Williams II",
+          "pos": "CB",
+          "snaps_2024": 113,
+          "cov_2024": 67.8
+        },
+        {
+          "name": "Chris Gant Jr.",
+          "pos": "S",
+          "snaps_2024": 35,
+          "cov_2024": 65.1
+        },
+        {
+          "name": "Alphie Guillory",
+          "pos": "S",
+          "snaps_2024": 28,
+          "cov_2024": 36.1
+        },
+        {
+          "name": "Matthew Moore",
+          "pos": "CB",
+          "snaps_2024": 12,
+          "cov_2024": 62.7
+        },
+        {
+          "name": "X'Avion Brice",
+          "pos": "CB",
+          "snaps_2024": 2,
+          "cov_2024": null
+        }
+      ],
+      "arrived_2024_to_2025": [
+        {
+          "name": "Will Jones II",
+          "pos": "S",
+          "snaps_2025": 886,
+          "cov_2025": 80.2
+        },
+        {
+          "name": "David Fisher",
+          "pos": "CB",
+          "snaps_2025": 718,
+          "cov_2025": 80.7
+        },
+        {
+          "name": "Da'Veawn Armstead",
+          "pos": "CB",
+          "snaps_2025": 702,
+          "cov_2025": 71.1
+        },
+        {
+          "name": "Patrick Smith-Young",
+          "pos": "S",
+          "snaps_2025": 659,
+          "cov_2025": 80.5
+        },
+        {
+          "name": "Jackson Lataimua",
+          "pos": "S",
+          "snaps_2025": 100,
+          "cov_2025": 37.9
+        },
+        {
+          "name": "Chase Canada",
+          "pos": "CB",
+          "snaps_2025": 79,
+          "cov_2025": 68.0
+        },
+        {
+          "name": "Tyrane Stewart",
+          "pos": "CB",
+          "snaps_2025": 33,
+          "cov_2025": 62.8
+        },
+        {
+          "name": "Julian Knox",
+          "pos": "S",
+          "snaps_2025": 25,
+          "cov_2025": 66.9
+        },
+        {
+          "name": "Harrison Dempsey",
+          "pos": "S",
+          "snaps_2025": 2,
+          "cov_2025": 60.0
+        }
+      ]
+    }
   },
   "comp_arcs": {
     "Tarheeb Still": [
