@@ -237,6 +237,28 @@
 
   /* Misc */
   .anchor-pad { scroll-margin-top: 120px; }
+
+  /* Verification disclosure */
+  .vd-strip { background: var(--brand-white); border: 1px solid var(--brand-line-lt); border-top: 4px solid var(--status-amber); border-radius: 14px; padding: 22px 24px 20px; margin: 22px 0 0; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
+  .vd-strip .wrap { max-width: 1180px; margin: 0 auto; }
+  .vd-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; gap: 10px; flex-wrap: wrap; }
+  .vd-eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--status-amber); margin-bottom: 4px; }
+  .vd-title { font-size: 18px; font-weight: 800; color: var(--brand-text-dk); margin: 0; }
+  .vd-byline { font-size: 12px; color: var(--brand-muted); }
+  .vd-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  @media (max-width: 800px) { .vd-grid { grid-template-columns: 1fr; } }
+  .vd-col { background: var(--brand-bg-lt); border-radius: 10px; padding: 14px 16px 12px; }
+  .vd-col.verified { border-left: 3px solid var(--status-green); }
+  .vd-col.family { border-left: 3px solid var(--brand-blue); }
+  .vd-col.ask { border-left: 3px solid var(--status-amber); }
+  .vd-col-lbl { font-size: 10px; font-weight: 800; letter-spacing: 1.3px; text-transform: uppercase; margin-bottom: 8px; }
+  .vd-col.verified .vd-col-lbl { color: var(--status-green); }
+  .vd-col.family .vd-col-lbl { color: var(--brand-blue); }
+  .vd-col.ask .vd-col-lbl { color: #B87A07; }
+  .vd-col ul { margin: 0; padding-left: 16px; }
+  .vd-col li { font-size: 12.5px; line-height: 1.45; color: var(--brand-text-dk); margin-bottom: 6px; }
+  .vd-col li:last-child { margin-bottom: 0; }
+  .vd-col strong { color: var(--brand-text-dk); }
 </style>
 </head>
 <body>
@@ -306,6 +328,50 @@
           <span class="offer-chip">Texas Tech</span>
           <span class="offer-chip">UCLA</span>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= VERIFICATION DISCLOSURE ============= -->
+<section style="max-width:1180px;margin:0 auto;padding:0 22px;">
+  <div class="vd-strip">
+    <div class="vd-head">
+      <div>
+        <div class="vd-eyebrow">For the family · Source transparency</div>
+        <h3 class="vd-title">What's verified, what's family-confirmed, what to ask the staff</h3>
+      </div>
+      <div class="vd-byline">Snapshot · May 21, 2026</div>
+    </div>
+    <div class="vd-grid">
+      <div class="vd-col verified">
+        <div class="vd-col-lbl">✓ Independently verified</div>
+        <ul>
+          <li>Kevin's <strong>track PRs</strong> — MileSplit official athlete page</li>
+          <li>Maryland, Oklahoma State, Kansas <strong>2026 coaching staffs</strong> — official athletics sites, checked May 21</li>
+          <li>All <strong>PFF snap counts + coverage grades</strong> — PFF NCAA defense 2024 + 2025 files</li>
+          <li>Tarheeb Still + Cobee Bryant <strong>career arcs</strong> — PFF career data</li>
+          <li>Brandon Shelby and Julian Wilson <strong>backgrounds</strong> — official KU + OSU announcements</li>
+        </ul>
+      </div>
+      <div class="vd-col family">
+        <div class="vd-col-lbl">• Family-confirmed (Monday call)</div>
+        <ul>
+          <li>Kevin's <strong>6'1" / 175</strong> measurables</li>
+          <li>Kevin's <strong>4.7 GPA</strong> (self-listed)</li>
+          <li><strong>Junior season stat line</strong> (32 tk, 4 PBU, 1 FF, 1 FR, 2 TFL) — sourced from Kevin's social</li>
+          <li><strong>Offer list including Maryland, OSU, Kansas</strong> — verbal on Monday call. 247 public profile currently lists only Kentucky, Texas Tech, UCLA</li>
+        </ul>
+      </div>
+      <div class="vd-col ask">
+        <div class="vd-col-lbl">⚐ Ask the staff to confirm</div>
+        <ul>
+          <li>Maryland's stated <strong>2027 class size</strong> at safety (staff-stated, not industry-confirmed)</li>
+          <li><strong>Aazaar Abdul-Rahim's developed-DB list</strong> beyond Banks + Still (the other names came from public bios I haven't independently checked)</li>
+          <li><strong>James Thomas Jr. track background</strong> (10.52 100m at Graceland) — from public bio</li>
+          <li><strong>Class years</strong> of returning DBs at each school (not pulled — verify with the staff)</li>
+          <li><strong>NIL Monitor items</strong> on each tab — refresh weekly from Matt Reinhart's feed</li>
+        </ul>
       </div>
     </div>
   </div>
